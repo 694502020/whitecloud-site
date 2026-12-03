@@ -146,4 +146,10 @@ def build():
         'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "\n".join(rows) + "\n</urlset>\n")
     open("docs/robots.txt", "w", encoding="utf-8").write(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n")
 
+    # 搜索引擎验证文件：verify/ 里的文件原样复制到站点根目录，重建不会丢
+    for src in glob.glob("verify/*"):
+        name = os.path.basename(src)
+        open(f"docs/{name}", "w", encoding="utf-8").write(open(src, encoding="utf-8").read())
+        print("验证文件:", name)
+
 build()
