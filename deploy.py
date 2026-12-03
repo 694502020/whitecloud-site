@@ -95,6 +95,12 @@ def main():
         blobs[rel] = b["sha"]
     blobs["docs/.nojekyll"] = call("POST", f"/repos/{owner}/{REPO}/git/blobs",
                                    {"content": "", "encoding": "utf-8"})[1]["sha"]
+    # IndexNow 密钥文件（Bing / Yandex 免登录验证用），build.py 会清空 docs，所以在这里补
+    keyfile = os.path.join(os.path.dirname(os.path.abspath(__file__)), "indexnow_key.txt")
+    if os.path.exists(keyfile):
+        key = open(keyfile, encoding="utf-8").read().strip()
+        blobs[f"docs/{key}.txt"] = call("POST", f"/repos/{owner}/{REPO}/git/blobs",
+                                        {"content": key, "encoding": "utf-8"})[1]["sha"]
 
     tree = [{"path": p, "mode": "100644", "type": "blob", "sha": s} for p, s in blobs.items()]
     st, t = call("POST", f"/repos/{owner}/{REPO}/git/trees", {"tree": tree})
