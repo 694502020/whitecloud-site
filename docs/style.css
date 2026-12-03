@@ -19,3 +19,4 @@ article p{margin:1.1em 0}
 .cta p{margin:.4em 0}.btns{display:flex;gap:10px;flex-wrap:wrap}
 .pn{display:flex;justify-content:space-between;gap:16px;font-size:14px}.pn a{max-width:48%;text-decoration:none}
 footer{max-width:720px;margin:0 auto;padding:0 20px 40px;font-size:13px;color:var(--soft)}
+.top nav a.lang{border:1px solid var(--accent);border-radius:999px;padding:2px 12px;color:var(--accent-d)}

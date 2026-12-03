@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://694502020.github.io/whitecloud-site/sitemap.xml
