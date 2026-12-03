@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """零依赖静态站生成器：content/*.txt -> docs/*.html
 用法：python build.py   （GitHub Pages 选择 main 分支的 /docs 目录发布）"""
-import glob, html, json, os, re, datetime
+import glob, html, json, os, re, datetime, shutil
 
 # ====== 只改这里 ======
 SITE_NAME = "White Cloud"
@@ -53,7 +53,7 @@ def load(lang):
     return arts
 
 def page(lang, title, body, other_href, desc="", path="", alt=None, ld=None):
-    t = TXT[lang]; up = "" if lang == "zh" else "../"
+    t = TXT[lang]; up = "" if lang == "en" else "../"
     full = f"{title} · {SITE_NAME}" if title else t["home"]
     desc = desc or t["about"]
     url = f"{SITE_URL}/{path}"
@@ -63,7 +63,7 @@ def page(lang, title, body, other_href, desc="", path="", alt=None, ld=None):
         zh_p, en_p = (path, alt) if lang == "zh" else (alt, path)
         seo += (f'<link rel="alternate" hreflang="zh-CN" href="{SITE_URL}/{zh_p}">'
                 f'<link rel="alternate" hreflang="en" href="{SITE_URL}/{en_p}">'
-                f'<link rel="alternate" hreflang="x-default" href="{SITE_URL}/{zh_p}">')
+                f'<link rel="alternate" hreflang="x-default" href="{SITE_URL}/{en_p}">')
     seo += (f'<meta property="og:type" content="{"article" if title else "website"}">'
             f'<meta property="og:title" content="{E(full)}"><meta property="og:description" content="{E(desc)}">'
             f'<meta property="og:url" content="{url}"><meta property="og:site_name" content="{E(SITE_NAME)}">'
@@ -99,16 +99,16 @@ def li(a):
 def build():
     A = {l: load(l) for l in TXT}
     U = []
-    os.makedirs("docs/en", exist_ok=True)
+    shutil.rmtree("docs", ignore_errors=True); os.makedirs("docs/zh", exist_ok=True)
     css = open("style.css", encoding="utf-8").read()
     open("docs/style.css", "w", encoding="utf-8").write(css)
     for lang, arts in A.items():
-        t = TXT[lang]; d = "docs" if lang == "zh" else "docs/en"
-        o_idx = "en/index.html" if lang == "zh" else "../index.html"
-        o_pre = "en/" if lang == "zh" else "../"
+        t = TXT[lang]; d = "docs" if lang == "en" else "docs/zh"
+        o_idx = "../index.html" if lang == "zh" else "zh/index.html"
+        o_pre = "../" if lang == "zh" else "zh/"
         other_has = {a["n"] for a in A["en" if lang == "zh" else "zh"]}
         w = lambda name, s: open(f"{d}/{name}", "w", encoding="utf-8").write(s)
-        pf = "" if lang == "zh" else "en/"; of = "en/" if lang == "zh" else ""
+        pf = "" if lang == "en" else "zh/"; of = "zh/" if lang == "en" else ""
         today = datetime.date.today().isoformat()
         def reg(name, has_alt=True):
             U.append((pf + name, (of + name) if has_alt else None, lang, today))
@@ -145,11 +145,5 @@ def build():
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
         'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "\n".join(rows) + "\n</urlset>\n")
     open("docs/robots.txt", "w", encoding="utf-8").write(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n")
-
-    # 搜索引擎验证文件：verify/ 里的文件原样复制到站点根目录，重建不会丢
-    for src in glob.glob("verify/*"):
-        name = os.path.basename(src)
-        open(f"docs/{name}", "w", encoding="utf-8").write(open(src, encoding="utf-8").read())
-        print("验证文件:", name)
 
 build()
