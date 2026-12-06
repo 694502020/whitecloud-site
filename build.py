@@ -7,8 +7,8 @@ import glob, html, json, os, re, datetime, shutil
 SITE_NAME = "White Cloud"
 TAGLINE = "换个角度，松开过度思考"
 SITE_URL = "https://694502020.github.io/whitecloud-site"  # 发布后的网址，末尾不要加 /
-AMAZON_URL = "https://www.amazon.com/"      # TODO: 换成你的电子书链接
-FIVERR_URL = "https://www.fiverr.com/"      # TODO: 换成你的 Gig 链接
+AMAZON_URL = "https://www.amazon.com/dp/B0GX2YHCMQ"      # 电子书详情页
+FIVERR_URL = "https://www.fiverr.com/s/P4m0Ylw"          # Fiverr Gig 短链
 BOOK_TITLE = "How to Eliminate Anxiety at its Root and Achieve Ultimate Peace of Mind"
 ABOUT = ("我是 White Cloud。我写关于焦虑、过度思考和自我苛责的文字，核心只有一个想法："
          "很多痛苦不是事情本身带来的，而是我们看待它的方式。换个视角，把现实当成一次临时的体验，"
