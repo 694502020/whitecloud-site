@@ -1,0 +1,212 @@
+## bias-blind-spot | Bias Blind Spot | Judgment
+You can name other people's biases and cannot see your own.
+Everyone rates themselves as less biased than average, which is statistically impossible. The mechanism is introspection: you can see your reasons but not the process that produced them, so your conclusions feel earned.
+Assume one of your firm opinions is biased and look for which one. The finding is usually quick.
+## naive-realism | Naive Realism | Social
+The belief that you see the world as it is, and that people who disagree are misinformed or dishonest.
+It removes the possibility that you are the one with the partial view, which makes disagreement feel like a moral problem rather than an informational one.
+State the other side's argument in a form they would accept. If you cannot, you are arguing with a version you built.
+## belief-perseverance | Belief Perseverance | Judgment
+A belief survives the evidence that created it.
+You form a view from information, the information is retracted, and the view stays. This is why corrections rarely work and why first reports stick even after they are withdrawn.
+Ask what you would believe if you had never seen the original claim.
+## semmelweis-reflex | Semmelweis Reflex | Social
+Rejecting new evidence because it threatens the existing order.
+Named after the doctor who was ignored for showing that handwashing saved lives. The reflex is strongest in groups with status invested in the old answer.
+Notice your first reaction to information that would require you to change something you have already defended publicly.
+## hostile-attribution-bias | Hostile Attribution Bias | Social
+Reading ambiguous behaviour as intentional hostility.
+A bumped shoulder, a short reply, a delayed email: the interpretation is malice and the response is defensive. It is common after periods of threat and it escalates conflicts that were not there.
+Generate one benign explanation before you respond to anything ambiguous.
+## illusory-truth-effect | Illusory Truth Effect | Attention
+Repetition makes a claim feel true, independent of whether it is.
+Familiarity is read as validity, which is why advertising, propaganda and rumor all rely on frequency. Knowing about the effect does not protect you from it.
+Ask whether you believe something because of evidence or because you have seen it many times.
+## illusory-correlation | Illusory Correlation | Judgment
+Seeing a relationship between two things that do not actually go together.
+Two memorable events close in time create a perceived link, especially when both are unusual. This is the engine behind most superstitions and many stereotypes.
+Ask how often the two things happen separately. The pairing usually disappears in the count.
+## clustering-illusion | Clustering Illusion | Probability
+Finding patterns in random sequences.
+Random data contains streaks and clusters that look designed. The mind is built to detect patterns and has no separate setting for when there are none.
+Before you name a pattern, ask how many random sequences you would have to look at to find one like this.
+## texas-sharpshooter | Texas Sharpshooter Fallacy | Probability
+Drawing the target after the shots land.
+You find the pattern first, then define the category to fit it, then present the fit as a discovery. It is the most common error in interpreting data about yourself.
+Fix the hypothesis before you look at the data, even in a private notebook.
+## denominator-neglect | Denominator Neglect | Probability
+Judging a rate without the number it is out of.
+Ten cases in a small town sounds alarming until you learn it is out of forty thousand people. Headlines supply the numerator and hide the denominator, which is where the meaning lives.
+Before reacting to any number, ask: out of how many, and over what period.
+## compassion-fade | Compassion Fade | Social
+Caring less as the number of people affected grows.
+One child's photo produces action; a famine affecting a million produces a statistic. Attention and emotion are calibrated for individuals, not for scale.
+Convert the number into one person with a name and a situation, then decide what you will do.
+## scope-insensitivity | Scope Insensitivity | Decision
+Willingness to pay or act does not scale with the size of the problem.
+People donate similar amounts to save two thousand birds or two hundred thousand. The emotional image is the same size, so the response is the same size.
+Decide by proportion rather than by feeling: what fraction of the problem does my action address.
+## system-justification | System Justification | Social
+Defending the existing arrangement even when it disadvantages you.
+The status quo feels legitimate because it is familiar, so people explain away unfairness rather than challenge it. This includes people on the receiving end.
+Ask whether you would design this arrangement from scratch, and what you would change first.
+## outcome-bias | Outcome Bias | Judgment
+Judging a decision by its result rather than by the information available at the time.
+A good decision with a bad outcome is treated as a mistake, and a reckless decision with a lucky outcome is praised. This teaches the wrong lesson and punishes good process.
+Ask what the decision looked like before the result was known.
+## name-letter-effect | Name-Letter Effect | Self-perception
+Preferring letters, places and products that resemble your own name.
+It is a small, reliable form of implicit self-esteem, and it influences choices you would describe as arbitrary.
+Notice whether your preferences cluster around familiar labels. The pull is real and usually invisible.
+## egocentric-bias | Egocentric Bias | Self-perception
+Overestimating how much of a shared situation was your contribution.
+In group work, everyone remembers their own input as larger than it was. In conflict, everyone remembers their own restraint and the other person's provocation.
+Ask each participant for their percentage before you total the contributions.
+## cryptomnesia | Cryptomnesia | Memory
+Mistaking someone else's idea for your own.
+You read, forget the source, and later generate the idea with a feeling of ownership. It is unintentional and common in creative work.
+Keep sources as you read. The record protects both you and the original author.
+## source-amnesia | Source Amnesia | Memory
+Remembering a fact and forgetting where it came from.
+The content survives and the credibility information disappears, which is why a rumor can become a belief while its origin is forgotten.
+When a claim matters, write the source next to it, including how reliable that source is.
+## sleeper-effect | Sleeper Effect | Memory
+A message from an unreliable source becomes more persuasive over time.
+The discount is attached to the source at the time, and the discount fades faster than the message. This is why discredited claims return.
+Re-check the origin before you repeat a claim you remember as convincing.
+## von-restorff-effect | Von Restorff Effect | Attention
+The item that stands out is the one that gets remembered.
+The one red slide, the one complaint, the one person who dressed differently. Distinctiveness is mistaken for importance, which distorts what you recall about a whole period.
+List the ordinary items alongside the vivid one before you judge the whole.
+## generation-effect | Generation Effect | Memory
+You remember what you produced better than what you read.
+Writing, explaining and summarising create stronger traces than rereading. This is why notes taken by hand beat highlights.
+Turn what you are learning into three sentences of your own before moving on.
+## testing-effect | Testing Effect | Memory
+Retrieving information strengthens it more than reviewing it.
+Closed-book recall is harder and produces far better retention than rereading. The discomfort of retrieval is the mechanism.
+Close the page and write what you remember, then check. Once is worth several passes.
+## zeigarnik-effect | Zeigarnik Effect | Overthinking
+Unfinished tasks stay in mind more than completed ones.
+It is why open loops keep surfacing at night and why a written list reduces the pressure. The mind is monitoring the unfinished.
+Write the next physical action for each open item, not just the item.
+## goal-gradient-effect | Goal Gradient Effect | Behavior
+Effort increases as you approach the finish.
+People speed up near the end of a queue or a project. It can be used deliberately: shorten the perceived distance to the goal.
+Make the remaining distance visible and small, and the effort follows.
+## escalation-of-commitment | Escalation of Commitment | Decision
+Continuing to invest in a failing course because you already invested.
+It is sunk cost plus identity: quitting feels like admitting the earlier decision was wrong. Each additional year makes quitting harder.
+Ask what you would advise someone who arrived today with no history.
+## parkinsons-law | Parkinson's Law | Behavior
+Work expands to fill the time available.
+Give a task a week and it takes a week, including the part that is really three hours. Deadlines create structure when they are real.
+Set a shorter deadline than feels comfortable, and protect it.
+## bikeshedding | Bikeshedding | Work
+Spending disproportionate time on trivial details and none on the hard decisions.
+Named for a committee that approved a reactor in minutes and argued about the bike shed for an hour. The easy topic wins because everyone can participate.
+In a meeting, ask which decision actually matters, and spend the time there.
+## commitment-bias | Commitment Bias | Social
+Sticking with a public position because changing it costs face.
+The cost is social, not informational. This is why people defend views they no longer hold.
+Say the update out loud: I was wrong about this part. It costs less than five years of defending it.
+## reactance | Reactance | Behavior
+Doing the opposite because someone pushed.
+Restrictions create a desire for the restricted thing, even when you did not want it before. This is why nagging produces the behaviour it complains about.
+Notice whether you are choosing something or refusing something. The second is not a preference.
+## illusion-of-transparency | Illusion of Transparency | Social
+Believing others can see your internal state more than they can.
+Your nervousness, your judgment, your intention all feel visible. In reality the audience sees a fraction, and usually a calmer version than you think.
+Ask someone afterwards what they noticed. The gap is usually large.
+## illusion-of-control | Illusion of Control | Decision
+Overestimating your influence over outcomes that are partly random.
+Rituals, lucky items, and elaborate routines feel causal because they are followed by results that would have happened anyway.
+Separate what your action actually changes from what it merely accompanies.
+## pessimism-bias | Pessimism Bias | Probability
+Systematically overestimating the likelihood of bad outcomes.
+It overlaps with anxiety and with depression, and it feels like realism. The forecast is usually not more accurate, it is simply more negative.
+Write the prediction and the probability, then check it later. Accuracy improves with feedback.
+## thought-action-fusion | Thought-Action Fusion | Anxiety
+Believing that thinking something makes it more likely to happen, or is morally equivalent to doing it.
+It is common in OCD and in superstitious thinking, and it turns intrusive thoughts into emergencies.
+Name it: a thought is an event in the brain, not an action in the world.
+## magical-thinking | Magical Thinking | Anxiety
+Connecting events through meaning rather than mechanism.
+If I think it, it happens; if I wear this, it goes well. It is normal in childhood and returns under stress, when control feels scarce.
+Notice the mechanism question: by what process would this cause that.
+## tempting-fate | Tempting Fate | Anxiety
+Avoiding statements of confidence because saying them aloud might cause a reversal.
+It is a protective ritual built on a feeling, not on evidence. The cost is that you never get to record a clear expectation.
+Write the confident prediction down. Nothing happens, and the record accumulates.
+## hot-cold-empathy-gap | Hot-Cold Empathy Gap | Decision
+You cannot predict, from a calm state, what you will do in an aroused one.
+Plans made when rested assume a rested person. This is why diets fail at night and why good intentions meet a different self at 11 p.m.
+Make the plan that the tired version of you would follow, not the one the rested version admires.
+## false-uniqueness | False Uniqueness | Social
+Believing your abilities and feelings are more unusual than they are.
+Everyone thinks their anxiety is stranger and their problems less common than average. The result is isolation that is factually wrong.
+Say the thing out loud once and watch how ordinary it turns out to be.
+## better-than-average | Better-Than-Average Effect | Self-perception
+Rating yourself above average on almost every positive trait.
+Driving, honesty, listening, intelligence. This cannot be true for everyone and it is not maintained by evidence.
+Pick one domain and find someone clearly better. It restores scale without costing anything.
+## self-enhancement | Self-Enhancement | Self-perception
+Remembering your successes more vividly than your failures.
+It protects mood and distorts learning. The failures fade, so the same mistake gets made again with full confidence.
+Keep a written record of mistakes and what you changed. Memory will not do it for you.
+## third-person-effect | Third-Person Effect | Social
+Believing others are more influenced by media than you are.
+Everyone thinks they are the immune one, which is why nobody adjusts for the effect they are under.
+Assume the content you consume is shaping you and choose the input accordingly.
+## social-desirability-bias | Social Desirability Bias | Social
+Answering in the way that makes you look good.
+It affects surveys, interviews, and your own self-reports. The reported version is cleaner than the real one.
+When you assess yourself, write the answer you would give a stranger who cannot judge you.
+## demand-characteristics | Demand Characteristics | Theory
+Behaving in the way you think the situation expects.
+In experiments, in therapy, in conversations: cues about the desired answer change the answer. This is why expectations can produce the result.
+Ask what outcome the other person seems to want before you conclude you agree.
+## publication-bias | Publication Bias | Evidence
+Studies with positive results get published; null results do not.
+The literature then overstates effects, and meta-analyses inherit the distortion. It is one reason confident claims about supplements and therapies collapse later.
+Prefer findings that have been replicated and that include registered null results.
+## naive-cynicism | Naive Cynicism | Social
+Assuming others are more self-interested than they are.
+It feels like sophistication and it corrodes cooperation. It also makes you miss genuine offers of help.
+Test it once: accept an offer without looking for the angle.
+## hostile-media-effect | Hostile Media Effect | Social
+Seeing neutral coverage as biased against your side.
+Both sides of an issue report the same article as favoring the other. The perception is produced by your position, not by the text.
+Have someone outside the issue read it and describe what it says.
+## false-balance | False Balance | Evidence
+Presenting two sides as equal when the evidence is not equal.
+Journalism does this for fairness, and it produces the impression of a live dispute where there is a consensus with a fringe.
+Ask about the weight of evidence, not the number of people speaking.
+## regression-fallacy | Regression Fallacy | Probability
+Explaining a return to average as the effect of an intervention.
+Extreme results are followed by less extreme ones, with or without treatment. This is why bad weeks are followed by better ones and why every remedy seems to work.
+Ask whether the starting point was unusually extreme before you credit the fix.
+## moral-luck | Moral Luck | Judgment
+Judging an action by its outcome when the outcome was out of the actor's control.
+Two identical decisions, one with a bad result, get different moral weight. The judgment tracks the harm, not the reasoning.
+Judge the decision by what was knowable at the time.
+## positivity-effect | Positivity Effect | Memory
+Older adults remember positive material better than negative.
+Attention shifts toward what is meaningful and pleasant, which is one reason emotional experience often improves with age despite decline in other areas.
+If you are younger and feel that nothing will improve, this is evidence from the other end of the curve.
+## cross-race-effect | Cross-Race Effect | Memory
+Faces from your own group are remembered better than faces from others.
+It is a perceptual expertise effect, not a statement about prejudice, and it is the source of many mistaken identifications.
+For anything that matters, slow down and describe features rather than relying on recognition.
+## picture-superiority-effect | Picture Superiority Effect | Memory
+Images are remembered better than words.
+Concrete, visual descriptions stick; abstractions evaporate. This applies to what you read and to what you say.
+Convert what you want to remember into a scene, and what you want others to remember into an image.
+## digital-amnesia | Digital Amnesia | Memory
+Remembering where information is stored instead of the information.
+Relying on search and notes is efficient and it reduces unaided recall. The trade is fine unless the access disappears.
+Keep the few things that matter in your own head or on paper.
+## time-saving-bias | Time-Saving Bias | Decision
+Misjudging how much time a speed increase actually saves.
+Doubling speed from 30 to 60 saves half the time; from 60 to 90 saves only a sixth. Intuition treats each increase as equally valuable.
+Calculate the time saved in minutes before you pay for the faster option.
