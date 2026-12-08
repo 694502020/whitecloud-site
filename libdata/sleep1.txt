@@ -1,0 +1,222 @@
+## why-sleep-matters | Why Sleep Matters for Anxiety | Basics
+Sleep is the cheapest anxiety treatment available and the one people cut first.
+A single bad night raises amygdala reactivity, lowers mood and makes threat detection more sensitive, which is why everything looks worse at 3am. Regular sleep does the reverse without any effort.
+## sleep-stages-explained | Sleep Stages, Plainly | Basics
+Sleep cycles through light sleep, deep sleep and REM roughly every ninety minutes.
+Deep sleep concentrates in the first half of the night and REM in the second, which is why cutting sleep short damages mood regulation disproportionately.
+## how-much-sleep-needed | How Much Sleep Do You Need? | Basics
+Most adults need seven to nine hours, and the range is genuinely wide.
+If you wake without an alarm and feel functional by mid-morning, you are probably getting enough. Needing caffeine to reach normal function is a rough sign you are not.
+## sleep-pressure | Sleep Pressure | Basics
+The build-up of sleepiness across the day, driven by adenosine.
+It rises from the moment you wake and is discharged by sleep. Napping or late caffeine reduces it, which is why both can make the night harder.
+## circadian-rhythm-basics | The Circadian Rhythm | Rhythm
+The internal clock that times sleepiness, alertness, temperature and hormones.
+It is set mostly by light and by the regularity of your wake time. Irregular hours blur the signal, and the body then has no clear cue for either state.
+## melatonin-what-it-does | What Melatonin Does | Rhythm
+It signals darkness to the body; it is a timing signal, not a sedative.
+Small doses taken at the right hour can shift the clock. Large doses taken late do little except produce vivid dreams and grogginess.
+## light-and-sleep | Light and Sleep | Rhythm
+Bright light in the morning advances the clock and improves night sleep.
+Bright light late at night delays it. The timing matters more than the type of bulb, although overhead light at midnight is the worst combination of bright and late.
+## temperature-and-sleep | Temperature and Sleep | Basics
+Core body temperature has to fall for sleep to begin.
+A cool room and warm feet are the practical version: the room around eighteen degrees suits most people, and warm extremities help the heat leave the core.
+## caffeine-half-life | Caffeine's Half-Life | Basics
+Caffeine has a half-life of about five hours in most people, longer in some.
+A four o'clock coffee still has a quarter of its dose in your system at two in the morning. The cutoff time matters more than the daily total.
+## alcohol-and-sleep | Alcohol and Sleep | Basics
+Alcohol shortens the time to fall asleep and fragments the second half of the night.
+It suppresses REM early and produces rebound arousal as it clears, which is why four hours of sleep after drinking feels worse than four hours without.
+## nicotine-and-sleep | Nicotine and Sleep | Basics
+Nicotine is a stimulant, and withdrawal during the night wakes people up.
+Smoking close to bed delays sleep onset and increases night waking. The effect is small, consistent and easy to test.
+## late-meals-and-sleep | Late Meals and Sleep | Basics
+Large meals close to bed increase reflux and raise core temperature.
+The problem is usually the size and the timing rather than the food itself. Three hours between dinner and bed solves most of it.
+## hydration-at-night | Water at Night | Basics
+Drinking a lot late means waking to urinate, which fragments sleep.
+Drink through the day and taper in the evening. Waking once is normal; waking three times is usually a fluid-timing problem.
+## bedroom-environment | The Bedroom Environment | Basics
+Dark, quiet, cool and boring is the target.
+Every cue in the room should point to sleep rather than to work, screens or argument. A single change, such as removing the desk, often shifts the whole pattern.
+## mattress-and-pillow | Mattress and Pillow | Basics
+Most people tolerate a wide range, and pain is the deciding factor.
+Replace what causes morning pain rather than what is old. A pillow that keeps the neck neutral matters more than an expensive mattress.
+## noise-and-sleep | Noise at Night | Basics
+Sudden noise wakes people more than constant noise does.
+A steady sound masks the spikes, which is why a fan or a hum works better than silence in a noisy building.
+## white-noise-use | White Noise | Basics
+Steady broadband sound reduces the contrast between background and sudden noise.
+It helps in shared or urban settings and it becomes a dependency for some people. Use it at the lowest effective volume.
+## eye-masks | Eye Masks | Basics
+Light reaches the retina even through closed eyelids and suppresses melatonin.
+A mask is one of the few cheap interventions with a consistent effect, especially in summer or in cities with street lighting.
+## blue-light-claims | Blue Light Claims | Basics
+Blue light is the most potent for shifting the clock, and the intensity of your screen matters more than its colour.
+Dimming the screen and dimming the room does more than a filter. A filter on a bright screen in a bright room changes little.
+## screens-and-sleep | Screens and Sleep | Rhythm
+Screens delay sleep through light, through engagement and through the content itself.
+The mechanism people underestimate is engagement: a stimulating feed at midnight is harder to leave than a dim screen. Stop the content before you stop the light.
+## reading-in-bed | Reading in Bed | Basics
+Reading on paper is one of the better pre-sleep activities.
+Reading on a phone is the same activity with light and a feed attached. The medium decides whether it works.
+## bed-sharing-and-sleep | Sharing a Bed | Basics
+Sharing improves some people's sleep and fragments others'.
+The honest test is a week apart and a week together, rated on how you feel at ten in the morning rather than at midnight.
+## pets-in-bed | Pets in Bed | Basics
+Pets wake light sleepers and comfort others.
+If you wake more than once a night and the animal moves, the animal is part of the pattern. Try a bed beside the bed for two weeks.
+## room-temperature-target | Room Temperature | Basics
+Around eighteen degrees suits most adults, with individual variation.
+Too warm is worse than too cold for most people, because it prevents the core temperature drop that sleep needs.
+## darkness-hormones | Darkness and Hormones | Rhythm
+Melatonin rises in dim light and falls in bright light within minutes.
+This is why a bright bathroom at 2am makes it hard to fall back asleep, and why a dim torch is worth keeping by the bed.
+## morning-light-protocol | Morning Light Protocol | Rhythm
+Ten to thirty minutes of outdoor light within an hour of waking.
+Indoor light is far weaker than daylight, even near a window. This single habit stabilises the clock more than any supplement.
+## evening-light-protocol | Evening Light Protocol | Rhythm
+Dim the room in the two hours before bed and avoid overhead light.
+Small lamps below eye level preserve melatonin far better than ceiling lights, at the same level of comfort.
+## shift-work-basics | Shift Work Basics | Rhythm
+Shift work fights the circadian system, and the strategy is damage limitation rather than perfection.
+Anchor one sleep block at a consistent time, use bright light deliberately at the start of a shift, and protect the recovery sleep absolutely.
+## jet-lag-basics | Jet Lag Basics | Rhythm
+The clock shifts about an hour a day, which is why crossing six time zones takes most of a week.
+Light at the destination's morning advances you; light in the evening delays you. Plan exposure rather than hoping to adapt.
+## social-jetlag | Social Jetlag | Rhythm
+The gap between weekday and weekend sleep timing.
+Two hours of drift is common and behaves like a mild weekly time-zone change. Keeping the wake time within an hour is the fix.
+## weekend-catch-up-trap | The Weekend Catch-Up Trap | Rhythm
+Sleeping until noon on Sunday delays the clock and makes Monday worse.
+The debt is real, and the repayment method is an earlier night rather than a later morning. Keep the wake time and go to bed earlier.
+## nap-rules | Nap Rules | Basics
+Short, early and rare works best for most people with night-time trouble.
+Twenty minutes before three in the afternoon is the safe window. Longer or later naps take pressure away from the night.
+## caffeine-nap | The Caffeine Nap | Basics
+Coffee immediately before a twenty-minute nap, then wake.
+The caffeine takes about twenty minutes to act, so you wake clearer. It is useful for shift workers and unhelpful for insomniacs.
+## power-nap-length | Power Nap Length | Basics
+Ten to twenty minutes avoids deep sleep and the grogginess that follows it.
+Thirty to sixty minutes produces sleep inertia that can last an hour. If you only have forty minutes, sleep for twenty.
+## insomnia-definition | What Counts as Insomnia | Insomnia
+Difficulty sleeping despite adequate opportunity, with daytime consequences, three nights a week for three months.
+Short stretches of bad sleep are normal and are not insomnia. The duration and the daytime cost are what make it a clinical pattern.
+## acute-vs-chronic-insomnia | Acute vs Chronic Insomnia | Insomnia
+Acute insomnia follows a trigger and usually resolves when the trigger does.
+Chronic insomnia persists after the trigger has gone, because the bed and the effort have become the problem. They need different approaches.
+## sleep-onset-insomnia | Trouble Falling Asleep | Insomnia
+Lying awake with a busy mind or a body that will not settle.
+It responds best to a wind-down sequence and to getting out of bed when frustrated, not to trying harder. Effort is the specific thing that keeps it going.
+## maintenance-insomnia | Waking in the Night | Insomnia
+Waking once or twice is normal; the problem is being unable to return.
+The response to the waking matters more than the waking. Checking the clock converts it into a calculation and raises arousal.
+## early-waking | Waking Too Early | Insomnia
+Waking at four or five and being unable to return to sleep.
+Common in depression and in high-stress periods, when cortisol is already rising. It is worth mentioning to a doctor if it persists for weeks.
+## conditioned-arousal | Conditioned Arousal | Insomnia
+The bed itself starts to trigger alertness because it has become the place where you struggle.
+This is why sleep improves on the sofa and fails in bed. Rebuilding the association is the core of insomnia treatment.
+## sleep-effort-paradox | The Effort Paradox | Insomnia
+Trying to sleep keeps you awake.
+Sleep arrives when attention is elsewhere, so any strategy that increases trying makes it less likely. The aim is to make sleep more likely rather than to force it.
+## clock-watching | Clock Watching | Insomnia
+Checking the time and calculating how much sleep is left.
+Each check raises arousal and confirms the disaster. Turning the clock away is one of the simplest effective interventions.
+## sleep-trackers | Sleep Trackers | Insomnia
+Devices estimate sleep from movement and heart rate, and they are often wrong.
+Wearables tend to underestimate sleep and to overstate how bad the night was, which increases anxiety. If the data makes you feel worse, stop reading it.
+## sleep-anxiety-loop | The Sleep Anxiety Loop | Insomnia
+Fear of not sleeping becomes the thing that prevents sleep.
+It runs: dread in the evening, effort in bed, poor sleep, more dread. The loop is broken at the dread and at the effort, not at the mattress.
+## paradoxical-intention | Paradoxical Intention | Insomnia
+Deliberately trying to stay awake, with lights off and eyes open.
+It removes the performance pressure that keeps sleep away, and it is one of the better-evidenced tricks for sleep-onset trouble.
+## sleep-restriction-therapy | Sleep Restriction | Insomnia
+Compressing time in bed to match actual sleep, which raises sleep pressure.
+It is effective and it makes you sleepier for the first two weeks. Do it with guidance if sleep is severely disrupted or you drive for a living.
+## stimulus-control-therapy | Stimulus Control | Insomnia
+Using the bed only for sleep, and leaving it when awake.
+It rebuilds the association that insomnia destroys. It is the single most reliable behavioural treatment for chronic insomnia.
+## sleep-compression | Sleep Compression | Insomnia
+A gentler version of restriction, reducing time in bed gradually.
+It suits people who cannot tolerate the sharper version. The principle is the same: match time in bed to time asleep, then expand.
+## wind-down-routine | The Wind-Down Routine | Basics
+A fixed thirty-minute sequence before bed, in the same order.
+The sequence becomes the cue and the body starts downshifting before you are under the covers. Three steps are enough, and consistency matters more than content.
+## buffer-zone | The Buffer Zone | Basics
+A gap between work and bed that is not spent on a screen.
+Without it, the working mind arrives in bed fully loaded. Even twenty minutes of something unrelated reduces the carry-over.
+## worry-journal | The Worry Journal | Insomnia
+Writing down the unfinished items and the first step for each, before bed.
+Externalising removes the need to hold them overnight. The step matters: a list of worries alone often increases arousal.
+## thought-blocking | Thought Blocking | Insomnia
+Saying stop and switching to a neutral scene for a few seconds.
+It works briefly and needs repetition. It is a distraction technique, not a cure, and it is useful in the middle of the night.
+## body-scan-for-sleep | Body Scan for Sleep | Insomnia
+Moving attention slowly through the body, releasing as you go.
+The task occupies attention with something dull and physical, which is exactly what sleep needs. Speed matters: slow enough to be boring.
+## progressive-relaxation-sleep | Progressive Relaxation for Sleep | Insomnia
+Tensing and releasing each muscle group in sequence.
+The contrast makes residual tension perceptible. Do the release slowly; the tension phase is only there to create the contrast.
+## breathing-for-sleep | Breathing for Sleep | Insomnia
+Longer exhales, at a comfortable pace, without counting to a target.
+Forcing a slow breath creates effort and air hunger. Let the exhale be gentle and slightly longer than the inhale.
+## racing-thoughts-at-night | Racing Thoughts at Night | Insomnia
+The mind speeds up exactly when the day ends.
+It is often delayed processing rather than a new problem. Scheduling a thinking window earlier in the evening reduces the backlog at midnight.
+## planning-tomorrow-night | Planning Tomorrow at Night | Insomnia
+Writing tomorrow's three tasks before bed.
+Unplanned tasks keep the mind alert. A written plan tells the system that nothing more is required tonight.
+## cognitive-shuffle | Cognitive Shuffle | Insomnia
+Randomly imagining unrelated objects, one after another, to derail verbal thought.
+Worry is verbal and sequential; random images are neither. It works for the same reason counting sheep is supposed to.
+## imagery-distraction | Neutral Imagery | Insomnia
+A detailed, boring, pleasant scene described slowly in the mind.
+Detail is what makes it work: a vague beach is not distracting, a specific garden with named plants is.
+## reverse-counting | Reverse Counting | Insomnia
+Counting backwards from three hundred by threes.
+It occupies working memory enough to block rumination and is dull enough not to excite. Stop if it becomes a performance.
+## white-bear-at-night | Don't Think About It Doesn't Work | Insomnia
+Trying not to think about something at night guarantees it returns.
+Give the mind a specific alternative task instead of a prohibition. Substitution works where suppression fails.
+## if-you-cant-sleep-rule | The Twenty-Minute Rule | Insomnia
+If you have been awake and frustrated for about twenty minutes, get up.
+Staying in bed while frustrated teaches the body that bed is where frustration happens. Leave, do something dull in low light, return when sleepy.
+## getting-out-of-bed-protocol | Getting Out of Bed Properly | Insomnia
+Leave the bed without drama, without a screen and without a plan for the day.
+Keep the room dim and the activity boring. Return only when you feel sleepy rather than when you feel tired of being up.
+## sleep-window | The Sleep Window | Insomnia
+A fixed window of time in bed rather than a fixed bedtime.
+It preserves flexibility while keeping the structure. The wake time stays constant; the bedtime moves with sleepiness.
+## fixed-wake-time | Why the Wake Time Matters Most | Rhythm
+The wake time anchors the clock; the bedtime follows it.
+It is the one variable most people can control and the one that produces the fastest change. Keep it within an hour, including weekends.
+## sleep-debt-repayment | Repaying Sleep Debt | Basics
+Repay with earlier nights, not later mornings.
+Extra morning sleep delays the clock and makes the next night harder. An hour earlier for three nights works better than a four-hour lie-in.
+## sleeping-pills-overview | Sleeping Pills: An Overview | Medication
+They work quickly, they work briefly, and they are not a long-term solution for most people.
+Prescriptions differ enormously in dependence risk and in how they affect sleep architecture. This is a conversation with a prescriber, not a decision from a webpage.
+## melatonin-supplement | Melatonin Supplements | Medication
+Useful for shifting timing, weaker as a sleep aid.
+Small doses taken a few hours before the target bedtime shift the clock; large doses at bedtime mostly produce grogginess. Ask about dose and timing specifically.
+## antihistamines | Antihistamines for Sleep | Medication
+Sedating antihistamines are common in over-the-counter sleep aids.
+Tolerance develops within days, and next-day grogginess is common. They are a short-term bridge, not a treatment.
+## benzodiazepines-sleep | Benzodiazepines for Sleep | Medication
+Effective in the short term and associated with dependence, tolerance and rebound insomnia.
+They suppress deep sleep and are risky with alcohol. Use should be time-limited and supervised, with a taper plan from the start.
+## z-drugs | Z-Drugs | Medication
+A group of sleeping tablets that act similarly to benzodiazepines with a different risk profile.
+They are prescribed short-term for severe insomnia. Complex sleep behaviours are a known risk, and duration should be limited.
+## antidepressants-sleep | Antidepressants and Sleep | Medication
+Some antidepressants are sedating and some are activating, which is why timing matters.
+They are sometimes prescribed for insomnia at low doses. Effects on sleep usually take weeks, not nights.
+## cbt-i-overview | CBT for Insomnia | Treatment
+The first-line treatment for chronic insomnia, and more effective long-term than medication.
+It combines stimulus control, sleep restriction, cognitive work and relapse prevention, usually over four to eight sessions. It is structured and it is uncomfortable for the first fortnight.
+## when-to-see-a-sleep-doctor | When to See a Sleep Specialist | Basics
+Loud snoring with pauses, falling asleep during the day, or insomnia that has not responded to basic changes.
+Also anything involving unusual night behaviour, or sleepiness that puts driving at risk. These need assessment rather than another app.

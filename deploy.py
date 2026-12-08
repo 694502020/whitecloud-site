@@ -55,6 +55,8 @@ def local_files():
     for root, dirs, names in os.walk(BASE):
         dirs[:] = [d for d in dirs if d not in SKIP_DIRS]
         for n in names:
+            if n.endswith((".log", ".err")):
+                continue
             full = os.path.join(root, n)
             rel = os.path.relpath(full, BASE).replace("\\", "/")
             out[rel] = open(full, "rb").read()
@@ -126,8 +128,21 @@ def main():
         if i % 100 == 0:
             print(f"  已上传 {i}/{len(upload)}")
 
-    tree = [{"path": p, "mode": "100644", "type": "blob", "sha": s} for p, s in shas.items()]
-    st, t = call("POST", f"/repos/{owner}/{REPO}/git/trees", {"tree": tree})
+    tree = [{"path": p, "mode": "100644", "type": "blob", "sha": shas[p]} for p, _ in upload]
+    for p in removed:
+        tree.append({"path": p, "mode": "100644", "type": "blob", "sha": None})
+    payload = {"tree": tree}
+    if parents and len(upload) + len(removed) < len(files):
+        payload["base_tree"] = parents[0]
+    t = {}
+    for attempt in range(4):
+        st, t = call("POST", f"/repos/{owner}/{REPO}/git/trees", payload)
+        if isinstance(t, dict) and "sha" in t:
+            break
+        print(f"  tree 创建失败 [{st}] {str(t)[:400]}")
+        time.sleep(3 + attempt * 4)
+    if not (isinstance(t, dict) and "sha" in t):
+        raise SystemExit("tree 创建连续失败，未提交")
     print(f"tree: {t['sha'][:8]}")
 
     st, c = call("POST", f"/repos/{owner}/{REPO}/git/commits",

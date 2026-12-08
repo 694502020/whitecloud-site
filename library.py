@@ -23,6 +23,9 @@ SEC = [
     ("scenarios", "Situation First Aid", "What to do in the first ten minutes of a specific situation."),
     ("faq",       "Questions",           "The questions readers actually send, answered directly."),
     ("tools",     "Micro Tools",         "Self-checks and five-minute instruments, no sign-up needed."),
+    ("sleep",     "Sleep Guide",          "Why sleep breaks under stress, and what actually repairs it."),
+    ("work",      "Work & Career",        "Pressure, performance and the specific fears that come with a job."),
+    ("relationships", "Relationships",    "Closeness, conflict and the patterns that repeat with different people."),
 ]
 SEC_TITLE = {k: t for k, t, _ in SEC}
 SEC_DESC = {k: d for k, _, d in SEC}
@@ -244,8 +247,8 @@ def build_all(docs="docs", site_url="", site_name="White Cloud", disclaimer="", 
       "Every entry in the White Cloud library, alphabetically.", og="website")
 
     # ---------- 总入口 ----------
-    order = ["biases", "concepts", "symptoms", "exercises", "daily",
-             "reframe", "path", "scenarios", "faq", "tools"]
+    order = ["biases", "concepts", "symptoms", "sleep", "exercises", "daily",
+             "reframe", "path", "scenarios", "work", "relationships", "faq", "therapy", "tools"]
     counts = {k: len(v) for k, v in DATA.items()}
     counts["daily"] = len(DAILY)
     if PATH:
