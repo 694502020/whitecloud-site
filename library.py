@@ -26,6 +26,10 @@ SEC = [
     ("sleep",     "Sleep Guide",          "Why sleep breaks under stress, and what actually repairs it."),
     ("work",      "Work & Career",        "Pressure, performance and the specific fears that come with a job."),
     ("relationships", "Relationships",    "Closeness, conflict and the patterns that repeat with different people."),
+    ("students",  "Students",             "Study pressure, exams and the specific fears of being at university."),
+    ("parents",   "New Parents",          "The first years, the intrusive thoughts, and the guilt nobody warns you about."),
+    ("caregivers", "Caregivers",          "Caring for someone else without disappearing in the process."),
+    ("freelancers", "Freelancers",        "Irregular income, no boss, and the anxiety that comes with both."),
 ]
 SEC_TITLE = {k: t for k, t, _ in SEC}
 SEC_DESC = {k: d for k, _, d in SEC}
@@ -248,7 +252,7 @@ def build_all(docs="docs", site_url="", site_name="White Cloud", disclaimer="", 
 
     # ---------- 总入口 ----------
     order = ["biases", "concepts", "symptoms", "sleep", "exercises", "daily",
-             "reframe", "path", "scenarios", "work", "relationships", "faq", "therapy", "tools"]
+             "reframe", "path", "scenarios", "work", "relationships", "students", "parents", "caregivers", "freelancers", "faq", "therapy", "tools"]
     counts = {k: len(v) for k, v in DATA.items()}
     counts["daily"] = len(DAILY)
     if PATH:
