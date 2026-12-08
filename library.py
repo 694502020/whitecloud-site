@@ -44,8 +44,10 @@ def _read(key):
                 continue
             lines = [l.rstrip() for l in block.split("\n")]
             head = [x.strip() for x in lines[0].split("|")]
-            if len(head) < 3:
+            if len(head) < 2:
                 raise SystemExit(f"{p}: 头部字段不足 -> {lines[0]}")
+            if len(head) == 2:
+                head.append("")
             slug, title, tag = head[0], head[1], head[2]
             rest = [l.strip() for l in lines[1:] if l.strip()]
             items.append(dict(slug=slug, title=title, tag=tag,
