@@ -1,0 +1,268 @@
+## catastrophizing | Catastrophizing | Judgment
+Your mind jumps to the worst available outcome and treats it as the likely one.
+A message from your boss saying "can we talk" becomes a meeting about being fired. A slightly elevated heart rate becomes a heart condition. The content of the thought is not the problem; the problem is that the worst branch of the tree gets all the attention and none of the probability.
+The way out is not to argue the thought is impossible. It is to ask what the middle outcomes are, and how often the worst one has actually happened in your life so far. Usually the answer is never.
+## confirmation-bias | Confirmation Bias | Judgment
+You look for evidence that supports what you already believe, and quietly discount what does not.
+If you suspect a colleague dislikes you, you will notice the one short reply and miss the three normal ones. The belief never gets tested, only fed, which is why it hardens over time instead of softening.
+The practical counter is to write down what evidence would prove you wrong before you go looking. If you cannot name it, you are not investigating, you are collecting.
+## negativity-bias | Negativity Bias | Attention
+Bad things weigh more than good things of the same size.
+This is not pessimism, it is wiring. The brain gives more processing time to threats because missing a threat used to be fatal and missing a compliment was not. In a modern week, that means one critical email can outweigh ten neutral ones.
+Naming it helps: when a day feels bad, ask whether it was actually bad or whether one bad event simply got more airtime than the rest.
+## availability-heuristic | Availability Heuristic | Probability
+You judge how likely something is by how easily an example comes to mind.
+Plane crashes feel more likely than car crashes because plane crashes get coverage and car crashes get a two-line notice. Vivid, recent and emotional events feel frequent, which is why the news makes the world feel more dangerous than your street does.
+When you estimate a risk, ask what your sample is made of. If the answer is headlines, you are estimating coverage, not probability.
+## anchoring | Anchoring | Judgment
+The first number you hear drags every later number toward it.
+A salary offer of 8k makes 10k feel generous even if the role is worth 14k. A jacket marked down from 900 feels cheap at 400 even if you would never have paid 400 for it.
+Before a negotiation or a purchase, write your own number first, from your own reasoning, and do not move it unless someone gives you an argument rather than a figure.
+## dunning-kruger-effect | Dunning-Kruger Effect | Self-perception
+Confidence and competence do not rise together; early confidence is often highest when skill is lowest.
+Beginners cannot yet see what they are missing, so the field looks simple. Experts can see the whole map, so they feel uncertain. This is why the loudest opinion in a room is rarely the most informed one.
+If you feel completely sure about something you have just started learning, treat that certainty as a signal to look for what you have not seen yet.
+## fundamental-attribution-error | Fundamental Attribution Error | Social
+You explain your own failures by situation and other people's failures by character.
+You were late because of traffic; they were late because they are careless. You snapped because you were exhausted; they snapped because they are rude. The same behavior gets two completely different explanations depending on whose it is.
+Before you conclude something about a person, ask what situation would make a reasonable person act exactly that way. There usually is one.
+## hindsight-bias | Hindsight Bias | Memory
+Once you know how something turned out, it feels like you knew it all along.
+After a breakup you remember the signs that it was doomed; before it, those signs were just ordinary Tuesday behavior. This makes you cruel to your past self, and it makes you a worse forecaster, because you never get to see your real predictions fail.
+Write predictions down before the outcome. The gap between what you wrote and what you remember thinking is the bias, and it is usually larger than you expect.
+## survivorship-bias | Survivorship Bias | Probability
+You study the winners and conclude that their habits caused the win.
+The visible sample is the one that made it. The thousands who did the same thing and disappeared are not on the stage, so the strategy looks far more reliable than it is. Books about successful founders are written by the survivors, about the survivors.
+Ask who is missing from the sample, and whether the same advice would have produced anything for them.
+## sunk-cost-fallacy | Sunk Cost Fallacy | Decision
+You keep going because of what you already spent, not because of where you are going.
+Three years into a degree you no longer want, the three years feel like a reason to continue. But the years are gone either way; the only real question is whether the next year is worth more than the alternatives.
+Make the decision as if you were arriving today with no history. If you would not start it now, that is your answer.
+## planning-fallacy | Planning Fallacy | Decision
+You estimate how long something will take by imagining the smooth version.
+The plan assumes no interruptions, no rework, no bad days. Real projects have all three, which is why everything takes roughly twice as long as the confident estimate and about as long as the anxious one.
+Before committing to a deadline, find a similar thing you have finished before. Use its actual duration, not your feeling about it, as the anchor.
+## loss-aversion | Loss Aversion | Decision
+Losing something hurts about twice as much as gaining the same thing feels good.
+This is why people hold losing positions too long, refuse good trades that require giving something up, and stay in situations that are merely tolerable because leaving feels like a loss. The status quo gets a discount it did not earn.
+When you are deciding whether to stay, price the loss and the gain separately. Ask which one you would choose if both were described as gains.
+## status-quo-bias | Status Quo Bias | Decision
+Doing nothing feels neutral, so it wins by default.
+Staying in a job you have outgrown, a city you no longer like, a habit you complain about weekly — none of these are decisions, which is exactly why they persist. Inaction does not feel like a choice, so it never gets examined.
+Once a year, ask of each big area of your life: if I were not already here, would I choose this? If not, you are choosing it by default, and default is a decision.
+## optimism-bias | Optimism Bias | Probability
+You believe bad things happen to other people at a higher rate than to you.
+Smokers underestimate their own risk while estimating everyone else's correctly. Drivers believe they are safer than average, which is statistically impossible. This bias keeps people functioning, but it also keeps them from preparing.
+The useful version is defensive: assume your risk is average for your situation, then decide what you would want to have done in advance.
+## spotlight-effect | Spotlight Effect | Social
+You think people are watching you far more than they are.
+The stain on your shirt, the awkward sentence in the meeting, the time you mispronounced a name — each one feels like a public event. In reality everyone is running the same calculation about themselves, which leaves no attention for yours.
+The next time you feel exposed in public, look around and try to recall what anyone else was wearing. The blank answer is the evidence.
+## bandwagon-effect | Bandwagon Effect | Social
+You adopt a belief because many people around you hold it.
+This is efficient most of the time, which is why the brain does it automatically. It becomes expensive when the crowd is wrong, early, or simply louder. In small groups the pressure is subtle: nobody argues, everyone assumes.
+Ask what you would believe if you were the only person who believed it. If the answer changes, the belief was social, not evidential.
+## halo-effect | Halo Effect | Social
+One good trait makes you assume everything else about a person is good.
+Attractive people are rated as more intelligent and more honest. Confident speakers are rated as more competent. A well-designed product feels more reliable. The impression from one dimension leaks into all the others.
+Judge the specific trait you actually need to judge. If you are hiring for diligence, do not let the pleasant voice answer for it.
+## horns-effect | Horns Effect | Social
+One bad trait makes everything else about a person look bad, the mirror image of the halo.
+One rude comment and you start reading every later sentence as hostile. One mistake and the whole body of work feels shaky. The person has not changed; your filter has.
+When someone has annoyed you, deliberately list two things they did well before you evaluate anything else they did. It restores the resolution of the picture.
+## self-serving-bias | Self-Serving Bias | Self-perception
+Success is your skill; failure is the situation.
+You got the result because you worked hard; you missed the deadline because the tools were slow. This protects self-esteem, and it also blocks learning, because the thing that actually went wrong is never the thing you look at.
+Take one failure a month and write the version where you caused 50 percent of it. You do not have to believe the number to find something useful in it.
+## actor-observer-bias | Actor-Observer Bias | Social
+You explain your behavior by context and other people's behavior by character.
+This is the close cousin of the fundamental attribution error, but it is about the asymmetry between the two viewpoints rather than about blame. From inside, you see the pressures. From outside, you only see the person.
+When someone's behavior seems to reveal who they are, imagine the meeting they just came out of. The behavior usually becomes ordinary.
+## false-consensus-effect | False Consensus Effect | Social
+You assume other people think the way you think, more than they do.
+Your own opinion feels like common sense, so you estimate that most people share it. This is why group decisions surprise people: everyone assumed agreement and nobody checked. It is strongest on things you feel strongly about.
+Before you say "everyone knows", name three people who disagree. If you cannot, you have not tested the belief, you have only projected it.
+## just-world-hypothesis | Just-World Hypothesis | Social
+You want to believe people get what they deserve, so you find reasons to blame victims.
+This is uncomfortable to admit, but it protects a useful feeling: that the world is ordered and that bad things will not happen to you if you behave correctly. The cost is that the moment someone suffers, your mind starts looking for what they did wrong.
+When you notice yourself doing this, separate the two questions. What happened to them, and what do I need to believe about the world to feel safe?
+## in-group-bias | In-Group Bias | Social
+You favor people who seem to belong to your group, even when the group is meaningless.
+Experiments that split strangers by a coin flip produce real favoritism within minutes. In real life the groups are teams, schools, accents, fandoms, and the effect is quiet: you give your side more benefit of the doubt.
+Notice who you extend patience to automatically. The gap between that and who you do not is the size of the bias.
+## out-group-homogeneity | Out-Group Homogeneity Bias | Social
+Everyone in the other group feels the same; everyone in your group feels like an individual.
+They all think alike, they all vote alike, they are all the same type. Your own side has nuance, exceptions, and reasonable disagreements. This is the perceptual engine behind stereotyping.
+Try to name three people in the other group who differ from each other. If you cannot, you are holding a category, not a set of people.
+## gambler-fallacy | Gambler's Fallacy | Probability
+You believe past random events change the odds of the next one.
+After five reds, black feels due. It is not; the wheel has no memory. The same pattern shows up in real life whenever people feel that a run of bad luck has earned them a good one, or that a long calm period is overdue for a crisis.
+Ask whether the mechanism that produced the past results can actually remember them. If it cannot, the streak means nothing about the next draw.
+## hot-hand-fallacy | Hot-Hand Fallacy | Probability
+You believe a person who has been succeeding is now more likely to keep succeeding.
+Sometimes this is true, when skill is genuinely improving or conditions persist. Often it is pattern-matching on noise, especially over short runs. The feeling of a hot streak is real; the predictive value is usually much smaller than the feeling.
+Distinguish streak from trend: a trend has a mechanism behind it. If you cannot name the mechanism, you are watching randomness.
+## conjunction-fallacy | Conjunction Fallacy | Probability
+A detailed story feels more likely than the general case it belongs to.
+"An anxious person who writes articles and studies psychology" feels more probable than "an anxious person", even though adding conditions can only reduce probability. Detail feels like evidence because it is easier to picture.
+Whenever a specific story feels more likely than the broad category, remember you are comparing vividness to math, and vividness almost always wins without being right.
+## base-rate-neglect | Base-Rate Neglect | Probability
+You ignore how common something is in favor of how well it fits the story.
+A quiet person who likes reading feels like a librarian, so you guess librarian, forgetting that there are vastly more readers than librarians. Fit beats frequency in intuition, and frequency is what the odds actually depend on.
+Before you judge a case, ask how many such cases exist at all. The base rate is boring and it usually decides.
+## representativeness-heuristic | Representativeness Heuristic | Judgment
+You judge by resemblance to a stereotype instead of by actual statistics.
+If it looks like the category, it is treated as the category. This works often enough to survive, and fails badly whenever the stereotype is vivid and the statistics are dull, which is exactly the situation with most fears.
+Ask what else looks like this but is not it. The examples you find are the cost of judging by resemblance.
+## affect-heuristic | Affect Heuristic | Judgment
+How you feel right now decides what you think is true and risky.
+When you feel good, risks look smaller and benefits look larger. When you feel anxious, everything looks more dangerous, including things that have not changed at all. The judgment follows the mood and then invents reasons for itself.
+Before a decision that matters, note your mood on a scale of one to ten. If it is extreme, postpone the judgment by a day if you can. You are not weighing evidence; you are weighing adrenaline.
+## fluency-effect | Fluency Effect | Attention
+Easy to process feels true.
+Statements in clear fonts, repeated several times, or phrased smoothly are rated as more likely to be correct, independent of content. This is why repetition works and why simple explanations beat accurate ones in arguments.
+When something feels obviously true, check whether the feeling came from the content or from how nicely it was said.
+## mere-exposure-effect | Mere Exposure Effect | Attention
+You like things more simply because you have seen them before.
+Songs you disliked become favorites after a month of commuting. A face becomes attractive after enough meetings. Familiarity is read by the brain as safety, and safety is read as preference.
+This is useful for building comfort and dangerous for building tolerance of bad situations. Ask whether you like it or have simply gotten used to it.
+## peak-end-rule | Peak-End Rule | Memory
+You remember an experience by its most intense moment and how it ended, not by its average.
+A holiday with one wonderful afternoon and a miserable last day is remembered as bad. A painful procedure that ends gently is remembered as less painful than a shorter one that ends sharply, even though the total pain was higher.
+When you evaluate a period of your life, check whether you are rating the ending. The ending is loud, and it is not the whole thing.
+## duration-neglect | Duration Neglect | Memory
+You underestimate how long feelings last, in both directions.
+The excitement of a purchase fades faster than expected, and the sting of a humiliation lasts longer than expected. Either way, the forecast was made from the peak and ignored the return to baseline.
+For any decision driven by how you will feel, ask what your baseline was two weeks ago. That is probably where you will be again.
+## impact-bias | Impact Bias | Memory
+You overestimate how much an event will change your life.
+Both the promotion and the rejection feel like they will restructure everything. Months later, life has mostly resumed its previous shape, with a new detail in it. This is not cynicism; it is the well-documented return to a personal baseline.
+Make big decisions on the change itself, not on the imagined emotional magnitude, because the magnitude is usually wrong in both directions.
+## immune-neglect | Immune Neglect | Memory
+You forget that you are good at recovering, so you forecast pain as if you had no coping system.
+People predict they would be devastated for years by events that, in reality, they adapt to within months. The psychological immune system is invisible from the inside because it works by reframing, and you cannot feel a reframe before it happens.
+When you fear an outcome, add one line to the forecast: and then I will adjust, the way I have adjusted before. Then name a time you did.
+## affective-forecasting-error | Affective Forecasting Error | Memory
+You are bad at predicting how you will feel, especially about things that have not happened.
+You overestimate intensity, underestimate adaptation, and misjudge which details will actually matter. The forecast feels certain because it is vivid, not because it is accurate.
+Before an emotionally loaded decision, find someone who has already done it and ask what they felt six months later. Their answer will be flatter than your imagination.
+## projection-bias | Projection Bias | Self-perception
+You assume your current state will continue, so you plan as if you will always feel the way you feel now.
+Shopping while hungry buys too much food. Deciding your life is fine while rested ignores what the tired version of you needs. The current mood writes the plan and then leaves.
+Make commitments when you are calm, and test them by asking what the low-energy version of you would do with them.
+## misinformation-effect | Misinformation Effect | Memory
+Later information rewrites what you remember about earlier events.
+Wording changes memory: "smashed" versus "hit" changes recalled speed, and a suggestive question can plant a detail that was never there. Confidence does not protect you; confident memories are frequently the edited ones.
+For anything that matters, write down what happened close to the event. Your memory is a draft that keeps getting revised without telling you.
+## change-blindness | Change Blindness | Attention
+You fail to notice large changes in a scene you are looking at.
+Someone swaps places with another person mid-conversation and most people do not notice. The world feels fully seen, but only a small window is actually processed, and the rest is filled in from expectation.
+This is worth remembering whenever you are certain about what you saw. Certainty about a scene is not the same as coverage of it.
+## inattentional-blindness | Inattentional Blindness | Attention
+When you focus hard on one thing, you stop seeing things you are not looking for.
+The famous experiment asks people to count basketball passes and half of them miss a person in a gorilla suit walking through the scene. Attention is a filter, and the filter is invisible from inside.
+When something matters, deliberately look for what you are not looking for. Name the category you have been ignoring and scan for it once.
+## choice-supportive-bias | Choice-Supportive Bias | Memory
+After you choose, you remember the chosen option as better and the rejected one as worse.
+This protects you from regret, and it also quietly rewrites your history. The option you turned down loses features it used to have; the path you took gains virtues it did not have at the time.
+If you want to learn from a decision, record the alternatives before you choose. Later, compare notes: you will see the edit.
+## endowment-effect | Endowment Effect | Decision
+Things you own are worth more to you than the same things unowned.
+You would not pay 300 for the ticket, but you would not sell it for 300 either. Ownership creates a reference point, and giving it up registers as a loss, which loss aversion then inflates.
+Ask what you would pay for this if you did not already have it. The number that comes back is closer to its real value to you.
+## ikea-effect | IKEA Effect | Self-perception
+You value things more because you built them.
+Assembled furniture, your own draft, your own plan, your own child's drawing. Effort creates attachment, which is why people defend their mediocre work harder than better work they did not make. It also explains why your own writing feels better than it reads.
+Get one piece of outside feedback before you decide how good something you made actually is.
+## zero-risk-bias | Zero-Risk Bias | Probability
+You prefer eliminating a small risk entirely over reducing a larger risk partially.
+Spending heavily to remove the last one percent of a danger feels better than halving a much bigger one, even though the second saves more lives. Complete removal is emotionally satisfying in a way that proportional reduction is not.
+Compare the absolute numbers before you choose. The option that removes the whole of a small thing usually loses to the option that shrinks a big thing.
+## omission-bias | Omission Bias | Decision
+Doing nothing that causes harm feels better than acting and causing the same harm.
+This is why people hesitate to intervene, speak up in a meeting, or end something that is clearly failing. The harm from inaction is diffuse and unattributed; the harm from action is yours and visible.
+Ask what the same outcome would look like if you had chosen it. If you would refuse to choose it, you are already choosing it.
+## belief-bias | Belief Bias | Judgment
+If a conclusion feels true, you accept the reasoning that led to it.
+Logical validity and believability are judged together, so a well-argued case for something you already believe passes without inspection, and a valid argument for something you dislike gets rejected for a flaw you invent.
+Test arguments you agree with more strictly than the ones you do not. That is where the pass is given for free.
+## recency-effect | Recency Effect | Memory
+The last thing that happened dominates your impression of the whole.
+A year of steady work is evaluated on the last month. A relationship is judged by the most recent argument. A restaurant is remembered by how the bill arrived.
+Ask what the pattern over the whole period was, not what the ending was. Write it down if you can, because the ending will overwrite the memory.
+## primacy-effect | Primacy Effect | Memory
+The first information you receive about someone shapes everything after it.
+First impressions are sticky because later details are interpreted through them. A person introduced as warm gets their silences read as thoughtfulness; introduced as cold, the same silences read as hostility.
+Judge the trait after you have at least three separate observations, and notice how much weight the first one is still carrying.
+## frequency-illusion | Frequency Illusion | Attention
+Once you notice something, it seems to be everywhere.
+You learn a word and it appears three times that week. The frequency has not changed; your filter has. This makes new concerns feel like growing trends and makes coincidences feel like signals.
+Before concluding something is on the rise, ask how many times you would have noticed it last month. Usually the answer is none, because you were not looking.
+## curse-of-knowledge | Curse of Knowledge | Communication
+Once you know something, you cannot remember what it was like not to know it.
+This is why explanations that make perfect sense to the explainer land as noise, and why experts are often worse teachers than people one step ahead. The knowledge has deleted the memory of the gap.
+If something you explained got a blank look, assume the fault is in the explanation, not in the listener's intelligence, and start one level lower.
+## telescoping-effect | Telescoping Effect | Memory
+You think recent events happened longer ago than they did, and distant events more recently.
+The last two years compress; the childhood years stretch. This distorts how fast you think you are changing and how far away your starting point really is.
+For anything where rate of change matters, use dates, not impressions. The calendar is not fooled by how vivid a memory feels.
+## rosy-retrospection | Rosy Retrospection | Memory
+You remember the past as better than it was.
+Old songs, old cities, old relationships and old jobs get a warm filter, while the irritations that were present at the time drop out. This is the engine behind the feeling that things used to be simpler.
+When you miss a period of your life, read something you wrote during it. The complaints are still there, and they are usually the same ones you have now.
+## declinism | Declinism | Social
+You believe things are getting worse, faster than the evidence supports.
+Each generation reports that the world is falling apart, and each generation's data is mixed: some things improve, some degrade, and the bad ones are more memorable. Declinism feels like realism, which is why it spreads easily.
+Before accepting the feeling, name one thing that has measurably improved in your own lifetime. If you cannot think of one, you have stopped looking, not run out of examples.
+## compromise-effect | Compromise Effect | Decision
+You pick the middle option because it feels safest, not because it is best.
+Add an expensive option and the mid-priced one suddenly looks reasonable. The middle is chosen for its position rather than its features, which is exactly why retailers put a decoy at the top.
+Compare the two options you would actually consider, and drop the rest of the set from the board before deciding.
+## decoy-effect | Decoy Effect | Decision
+An option that nobody would choose can change what you choose.
+A dominated third option exists to make one of the others look better. Its job is not to be picked; its job is to move the comparison.
+When a menu feels like it has a trap in it, it usually does. Compare each pair directly, ignoring the option that makes no sense on its own.
+## default-effect | Default Effect | Decision
+You keep whatever option was set in advance.
+Opt-in versus opt-out changes participation by enormous margins without changing anyone's stated preference. Defaults feel like the neutral state, so they escape scrutiny, which is why they are where the leverage is.
+Audit your defaults once: the settings, subscriptions, habits and commitments you never chose. Each one is a decision made by someone else, or by a past version of you.
+## framing-effect | Framing Effect | Judgment
+The same fact changes your choice depending on how it is worded.
+Ninety percent survival and ten percent mortality are the same number and produce different decisions. Gains and losses activate different risk appetites, so the frame decides the answer more often than the content does.
+Restate any important number in the opposite frame before deciding. If your preference flips, the preference was about the wording.
+## contrast-effect | Contrast Effect | Perception
+You judge things by what is next to them, not by their own value.
+A 400 shirt feels cheap after a 2000 one, and expensive after a 100 one. Your own salary feels low or high depending on whose you heard last. The reference point moves silently and takes your judgment with it.
+Compare to your own past number or your own goal, not to whatever is displayed beside it.
+## overconfidence-effect | Overconfidence Effect | Self-perception
+Your confidence is consistently higher than your accuracy.
+People give 90 percent confidence intervals that contain the true answer about 50 percent of the time. The gap is largest for hard questions and familiar domains, because both feel like places where you should be right.
+Put a number on your confidence and then check a few of them. The first time your 90 percent estimate is wrong, the calibration starts to work.
+## identifiable-victim-effect | Identifiable Victim Effect | Social
+One named person moves you more than a thousand unnamed ones.
+A single photo raises more than a statistic about a million. This is not a moral failure, it is how attention works: a face has a story attached, and a number does not.
+When a large number stops moving you, look for one person inside it. That is the honest way to feel the size again.
+## self-reference-effect | Self-Reference Effect | Memory
+You remember things better when they connect to you personally.
+Information about yourself is processed more deeply, so it sticks. This is why advice only lands when it is already about your situation, and why the same sentence in an article can be forgettable or unforgettable depending on whether it names your exact behavior.
+When you read something useful, immediately write one sentence about how it showed up in your week. That sentence is what you will keep.
+## information-avoidance | Information Avoidance | Attention
+You avoid information that might force you to act.
+Not opening the bill, not checking the account balance, not asking the question whose answer you suspect. The avoidance buys calm now and charges interest later, because the situation keeps developing whether or not you look.
+Notice the specific thing you have been not looking at. Usually the cost of looking is a bad afternoon, and the cost of not looking is a bad season.
+## ambiguity-effect | Ambiguity Effect | Decision
+You prefer a known risk over an unknown one, even when the unknown is probably better.
+People pick a 50 percent chance they understand over a 60 percent chance they do not. This keeps you inside familiar options and makes you reject opportunities that are merely unclear rather than actually bad.
+Ask whether you are refusing the option or refusing the uncertainty. If it is the second, get one more piece of information, then decide.
+## risk-compensation | Risk Compensation | Behavior
+When something feels safer, you take more risk to match.
+Seatbelts made some drivers drive faster; safety features increase following distance tolerance; a locked phone makes you leave it lying around. The protection is real, but the behavior adapts and eats part of the benefit.
+When you add a safeguard, check whether your behavior changed with it. The net gain is smaller than the engineering gain.
+## normalcy-bias | Normalcy Bias | Attention
+You underestimate the chance that something unusual is happening and keep behaving as if it is not.
+Smoke in the corridor gets explained as cooking. A clear warning gets filed as an overreaction. The mind defaults to the ordinary explanation because the ordinary explanation requires no action.
+In an emergency, assume your first explanation is the comfortable one and check it against the least comfortable one before you decide to sit still.
+## hindsight-forecast | Hindsight Forecast | Probability
+You treat an outcome that already happened as evidence that it was predictable.
+This is the twin of hindsight bias, but forward-looking: after one success, the method feels proven; after one failure, the plan feels doomed. One sample is being read as a law.
+Ask how many times the same approach has been tried. If the answer is once, you have a story, not a result.

@@ -1,0 +1,133 @@
+## anxiety-ruler | The 0–10 Anxiety Ruler | Assessment
+A one-minute rating of your current state, used to compare moments instead of trusting the whole feeling.
+Rating forces a number where the mind offers "unbearable". Numbers can be tracked, and tracking is what shows you that the level moves.
+>Rate right now, zero to ten, without thinking about why.
+>Write the number and the time.
+>Note what was happening in the hour before.
+>Do the same three times a day for a week, then look at the pattern rather than any single number.
+## worry-log | Worry Log | Assessment
+A written record of each worry, its predicted outcome, and what actually happened.
+Most people are certain their worries come true. The log is the only version of that claim that can be checked.
+>Columns: date, the worry in one line, predicted outcome, how likely you felt.
+>Two weeks later, fill the outcome column.
+>Count how many predictions happened as feared.
+>Keep the page; the count is the evidence, not the memory.
+## avoidance-map | Avoidance Map | Assessment
+A list of the things you no longer do, in order of how much they cost you.
+Avoidance is invisible because it looks like preference. Writing it down turns a set of habits into a map you can act on.
+>List everything you have stopped doing in the last year: places, calls, people, tasks.
+>For each, write what it would cost you if it stayed this way for five years.
+>Sort by cost, not by difficulty.
+>The top three are your work.
+## sleep-log | Two-Week Sleep Log | Assessment
+Bedtime, wake time, estimated sleep, and how the following day felt.
+Sleep and anxiety are tangled, and the tangle is impossible to see without data. Two weeks is enough to reveal the pattern.
+>Track the time you got into bed, the time you slept, the time you woke, and any waking during the night.
+>Rate the next day's anxiety, zero to ten.
+>Keep caffeine and alcohol in a separate column.
+>Look for the two days that were best, and what was different about the night before.
+## caffeine-audit | Caffeine Audit | Assessment
+Counting every source of caffeine and when you take it.
+Most people underestimate by a third because they forget tea, cola and painkillers. The total and the timing matter more than the type.
+>List every drink and tablet with caffeine, with the time.
+>Add up the total and mark the last dose.
+>Calculate how many hours before bed that last dose lands.
+>Move the cutoff earlier by two hours for one week and rate your sleep.
+## energy-audit | Energy Audit | Assessment
+Which activities give energy and which take it, over one ordinary week.
+Anxiety management is partly a scheduling problem: too many drains and no restorers produces a baseline that no breathing exercise can fix.
+>Each evening, list what you did and mark each as plus or minus.
+>Note the people, not just the tasks.
+>At the end of the week, find the two biggest drains and the two biggest restorers.
+>Change one drain and protect one restorer in next week's calendar.
+## values-sort | Values Card Sort | Assessment
+Choosing the five areas that matter most, then checking how the week was spent.
+Nobody's calendar matches their stated values, but the size of the gap is informative.
+>Write twenty things people value: honesty, family, craft, freedom, security, learning, health, kindness.
+>Cut to ten, then to five, without hedging.
+>Compare the five to how you spent the last seven days.
+>Pick one small change that closes a visible gap.
+## social-battery | Social Battery Check | Assessment
+Rating how much contact you can carry before and after, instead of assuming.
+Some anxiety is mislabelled introversion, and some isolation is mislabelled independence. The ratings separate them.
+>Rate your energy before and after each social event this week, zero to ten.
+>Note the size of the group and the length.
+>Find the pattern where the rating goes up and where it collapses.
+>Design next week with one of each.
+## weekly-review | The Twenty-Minute Weekly Review | Assessment
+A fixed weekly slot to look at what happened, instead of carrying it continuously.
+Reviewing on a schedule removes the ambient sense that something is unresolved. It also builds the record that memory destroys.
+>Choose a time, same day each week.
+>Write what went well, what was hard, and what you avoided.
+>Check the worry log for predictions that failed.
+>Choose one thing to do differently next week, and one thing to drop.
+## trigger-map | Trigger Map | Assessment
+Naming the specific situations, times and people that reliably raise the level.
+Triggers feel random until they are written down. After a month, most people find four or five that account for most of the episodes.
+>For each difficult moment this week, note where you were, who was there, what happened just before.
+>Group the entries by similarity.
+>Mark which ones are avoidable and which are not.
+>Work on the unavoidable ones first, because those are the ones that will keep happening.
+## thought-count | Thought Frequency Count | Assessment
+Counting how often a specific thought appears, rather than arguing with it.
+Counting changes the relationship: the thought becomes an event with a number instead of a truth with a verdict.
+>Choose one recurring thought and write it down exactly.
+>Keep a tally for three days, on paper or in notes.
+>Do not analyse it while counting.
+>Look at the number. It is almost always higher than estimated, and the tally itself reduces the frequency.
+## body-tension-scan | Body Tension Scan | Assessment
+A two-minute check of the four places tension hides: jaw, shoulders, stomach, hands.
+Most chronic tension is below the threshold of notice until it becomes pain. Scanning catches it earlier, when it is cheap to release.
+>Sit, and check the jaw: are the teeth touching.
+>Drop the shoulders and notice how far they moved.
+>Soften the stomach; check whether you are holding it in.
+>Open the hands, then rate the overall tension zero to ten.
+## screen-audit | Screen Audit | Assessment
+Actual hours, by app, for one week, with the anxiety ratings next to them.
+The relationship is usually not what people assume. Some scrolling is recovery and some is avoidance, and only the numbers tell them apart.
+>Record the weekly screen report on the same day each week.
+>Note the two apps with the highest time.
+>Rate your anxiety on the days with the highest use.
+>Try a one-week experiment with one app removed, and compare the ratings.
+## support-map | Support Map | Assessment
+Who you can call for what, written down before you need it.
+Under stress, the list of names disappears from memory, which is why people in difficulty contact nobody. A written map removes the retrieval problem.
+>List five people and what each is good for: practical help, distraction, honesty, company, professional advice.
+>Mark who knows about the difficult thing.
+>Notice if one name is carrying everything.
+>Decide who you will tell next, and what you will say.
+## decision-log | Decision Log | Assessment
+Recording decisions, the reasoning, and the outcome three months later.
+This is the only way to find out whether your decision process is good, rather than whether the result was lucky.
+>Write the decision, the date, the options you rejected and why.
+>Write your confidence that you will not regret it, as a percentage.
+>Set a reminder for three months.
+>Review: was the process sound, regardless of the outcome.
+## boundary-script | Boundary Script Builder | Assessment
+Writing the exact sentence for the request you keep saying yes to.
+Boundaries fail at the sentence level, not at the intention level. A prepared line survives the discomfort of the moment.
+>Name the request you want to decline.
+>Write one sentence of no, one short reason, and one alternative if you genuinely want to offer it.
+>Say it out loud three times, including the pause after.
+>Use it once this week, and change nothing mid-sentence.
+## crisis-plan | One-Page Crisis Plan | Assessment
+What to do in the worst hour, written when you are calm.
+During a crisis, the part of the brain that plans is offline. The plan exists so the calm version of you can give instructions to the activated version.
+>List your early warning signs.
+>List three things that reliably help a little, in order.
+>List two people and how to reach them.
+>Write the sentence that says when to seek urgent help, and the number to call.
+## progress-ruler | Progress Ruler | Assessment
+Rating how close you are to the life you want, not how bad you feel.
+Feeling is a noisy measure. Behaviour is a stable one, and it is what actually changes.
+>List five things you stopped doing when the anxiety was worst.
+>Rate how much of each you have recovered, zero to one hundred.
+>Repeat monthly.
+>Compare to last month, never to other people.
+## two-week-baseline | Two-Week Baseline | Assessment
+Recording sleep, movement, caffeine, social contact and anxiety for fourteen days.
+This is the instrument you build before changing anything, so that later you can tell whether the change did anything.
+>Each evening, one line: sleep hours, movement yes or no, caffeine units, one social contact yes or no, anxiety zero to ten.
+>Do not change anything during these two weeks.
+>At the end, look for the correlations.
+>Change one variable, keep the log running.

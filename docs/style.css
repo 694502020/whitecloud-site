@@ -20,3 +20,14 @@ article p{margin:1.1em 0}
 .pn{display:flex;justify-content:space-between;gap:16px;font-size:14px}.pn a{max-width:48%;text-decoration:none}
 footer{max-width:720px;margin:0 auto;padding:0 20px 40px;font-size:13px;color:var(--soft)}
 .top nav a.lang{border:1px solid var(--accent);border-radius:999px;padding:2px 12px;color:var(--accent-d)}
+.crumb{font-size:13px;color:var(--soft);margin:8px 0 4px}
+.crumb a{color:var(--soft);text-decoration:none;border-bottom:1px dotted #d9c49a}
+.meta{font-size:14px;color:var(--soft);margin:-4px 0 14px}
+.libgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin:26px 0}
+.libgrid a{display:block;background:var(--card);border-radius:12px;padding:14px 16px;text-decoration:none;color:var(--ink)}
+.libgrid a:hover{background:#ffe9a8}
+.libgrid strong{display:block;font-size:16px;margin-bottom:4px}
+.libgrid span{font-size:13px;color:var(--soft);line-height:1.5}
+.chips{margin:10px 0 18px;line-height:2.2}
+.chips a{display:inline-block;font-size:13px;background:var(--card);border-radius:999px;padding:2px 12px;margin:0 6px 6px 0;text-decoration:none;color:var(--accent-d)}
+.quote{font-size:21px;line-height:1.7;font-weight:600;background:var(--card);border-radius:12px;padding:20px 22px;margin:18px 0 24px}

@@ -1,0 +1,20 @@
+## stage-name-it | Stage 1: Name What Is Happening | 1
+The first task is not to fix anything. It is to stop calling the whole experience "bad" and start distinguishing the parts.
+Most people arrive with a single word for a dozen different states: dread, tension, fog, dread again. Naming them precisely is what makes the rest of the library usable, because different states need different responses.
+@ symptoms/racing-heart, symptoms/brain-fog, concepts/meta-worry
+## stage-see-the-loop | Stage 2: See the Loop | 2
+Anxiety is maintained by a cycle, not by a single thought. The cycle is usually: sensation, interpretation, avoidance, relief, more fear.
+Mapping your version of it is the highest-value hour you will spend. Once you can see the loop, you can see the one place where it is cheapest to interrupt.
+@ biases/catastrophizing, concepts/avoidance, concepts/reassurance-seeking
+## stage-interrupt | Stage 3: Interrupt in the Moment | 3
+In an activated state, insight does not land. What works is small, practised and physical.
+This stage is about having two or three moves ready before you need them, so the choice is not being made by a nervous system at full volume.
+@ exercises/longer-exhale, exercises/worry-window, scenarios/panic-on-public-transport
+## stage-change-relationship | Stage 4: Change Your Relationship to the Thoughts | 4
+The goal stops being "no anxious thoughts" and becomes "not run by them". That shift is what makes progress durable.
+Acceptance and defusion are not resignation. They are the removal of the second struggle, which is usually larger than the first.
+@ concepts/acceptance, concepts/cognitive-defusion, exercises/defusion-repeat
+## stage-build-life | Stage 5: Build a Life That Is Not About Anxiety | 5
+At some point the work has to stop being about the problem, or the problem becomes the organizing principle of your life.
+Values, contact, work, and small commitments are what give the nervous system a reason to stand down. This stage is not an ending; it is the part that continues.
+@ concepts/values-clarification, exercises/values-check, concepts/behavioral-activation

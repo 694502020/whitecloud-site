@@ -110,12 +110,15 @@ def build():
         w = lambda name, s: open(f"{d}/{name}", "w", encoding="utf-8").write(s)
         pf = "" if lang == "en" else "zh/"; of = "zh/" if lang == "en" else ""
         today = datetime.date.today().isoformat()
+        more_lib = "library/index.html" if lang == "en" else "../library/index.html"
+        more_txt = "More →" if lang == "en" else "更多 →"
         def reg(name, has_alt=True):
             U.append((pf + name, (of + name) if has_alt else None, lang, today))
         w("index.html", page(lang, "", f"""<section class="hero"><h1>{E(t['tag'])}</h1><p>{E(t['about'])}</p>
 <a class="btn" href="articles.html">{t['read']}</a></section>
 <h2 class="sec">{t['latest']}</h2><ul class="list">{''.join(li(a) for a in arts[:6])}</ul>
-<p><a href="articles.html">{t['more'].format(n=len(arts))}</a></p>{cards(t)}""", o_idx, t["about"], pf + "index.html", of + "index.html",
+<p><a href="articles.html">{t['more'].format(n=len(arts))}</a></p>
+<p><a class="btn ghost" href="{more_lib}">{more_txt}</a></p>{cards(t)}""", o_idx, t["about"], pf + "index.html", of + "index.html",
  {"@context": "https://schema.org", "@type": "WebSite", "name": SITE_NAME, "url": SITE_URL, "inLanguage": t["lang"],
   "description": t["about"], "author": {"@type": "Person", "name": SITE_NAME}}))
         reg("index.html")
@@ -133,6 +136,14 @@ def build():
             reg(a["file"], a["n"] in other_has)
         print(lang, len(arts), "篇")
 
+    # 知识库：libdata/*.txt -> docs/library/**
+    if os.path.isdir("libdata"):
+        import library
+        lib = library.build_all("docs", SITE_URL, SITE_NAME, TXT["en"]["disc"], cta(TXT["en"]), today)
+        for p in lib:
+            U.append((p, None, "en", today))
+        print("library", len(lib), "页")
+
     rows = []
     for p, alt, lang, d in U:
         links = ""
@@ -146,4 +157,6 @@ def build():
         'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "\n".join(rows) + "\n</urlset>\n")
     open("docs/robots.txt", "w", encoding="utf-8").write(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n")
 
-build()
+
+if __name__ == "__main__":
+    build()
