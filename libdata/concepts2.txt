@@ -1,0 +1,192 @@
+## threat-detection | Threat Detection | Anxiety
+The attentional system that scans for danger before you consciously decide to look.
+It runs constantly and mostly below awareness, which is why you can feel watched without knowing why, or notice an angry face in a crowd you were not studying. In anxiety the threshold for flagging is lowered.
+You cannot switch the scan off, but you can give it scheduled work: one deliberate check at a set time instead of a continuous sweep.
+## cognitive-avoidance | Cognitive Avoidance | Overthinking
+Avoiding thoughts and memories rather than situations.
+You keep busy, change the subject internally, or think about something safe the moment a difficult memory surfaces. The avoidance reduces discomfort immediately and prevents the memory from being processed.
+Notice the moment you swerve. Staying with the thought for ninety seconds is usually enough to take the charge out of it.
+## emotional-granularity | Emotional Granularity | Emotion
+The ability to name what you feel with precision rather than a single broad label.
+People with high granularity distinguish dread from disappointment from shame, and they regulate better because each has a different response. Low granularity turns everything into bad and leaves you with only one move.
+Learn three new feeling words a week and use them in a sentence about your actual day.
+## vagal-tone | Vagal Tone | Body
+The baseline activity of the vagus nerve, which governs how quickly you come down from arousal.
+Higher tone means a faster return to calm after stress, and it is trainable through slow exhaling, humming, cold exposure and steady aerobic movement.
+Recovery speed matters more than how easily you get activated; measure the return, not the peak.
+## arousal-reappraisal | Arousal Reappraisal | Emotion
+Reading the same physical activation as readiness rather than threat.
+The body's rev-up is ambiguous: pounding heart before a speech can be labelled fear or excitement, and the label changes performance. Reappraisal does not remove the arousal, it changes its meaning.
+Before a difficult event, say: my body is getting ready for this. Then check whether the interpretation holds.
+## experiential-avoidance | Experiential Avoidance | Behavior
+Trying to control or eliminate unwanted internal experiences, including thoughts and sensations.
+It is the engine behind most anxiety maintenance: the harder you work to not feel something, the more of your life gets organized around it. The alternative is willingness, not resignation.
+Pick one discomfort you have been managing and let it be present for ten minutes without a strategy.
+## distress-tolerance | Distress Tolerance | Emotion
+The capacity to stay in an uncomfortable state without acting to escape it.
+It is a skill, not a trait, and it is built in small increments. People with low tolerance need the discomfort gone before they can function; people with high tolerance can carry it while doing the task.
+Practise with small discomforts so the capacity exists when the large one arrives.
+## affect-labelling | Affect Labelling | Emotion
+Putting feelings into words, which measurably reduces amygdala response.
+Saying I am angry about being ignored does something different from being angry. The label moves the state from the alarm system to the language system.
+Describe the feeling in one sentence before you act on it.
+## rumination-vs-reflection | Rumination vs Reflection | Overthinking
+Reflection asks questions that can be answered; rumination repeats questions that cannot.
+Reflection produces a decision, a plan, or a new understanding. Rumination produces the same loop with more certainty that you are worthless.
+Before you continue thinking, ask which one this is. If nothing has changed in twenty minutes, stop and write instead.
+## self-focused-attention | Self-Focused Attention | Social
+Attention turned inward on your own appearance, performance and sensations.
+It is the core mechanism of social anxiety: the more you monitor yourself, the worse you perform, which then confirms the monitoring. The exit is outward attention on the other person or the task.
+In a conversation, count how many times you check yourself, then deliberately ask one question.
+## post-event-processing | Post-Event Processing | Social
+Reviewing a social interaction afterwards for evidence of failure.
+It feels like learning and functions as self-punishment. The review selects the awkward moments and discards the ordinary ones, then stores the edited version as memory.
+Set a five-minute limit, write what actually happened, and stop. Then check the memory next week.
+## safety-signal | Safety Signals | Anxiety
+An object or person whose presence lowers anxiety in a feared situation.
+They help in the short term and become requirements in the long term, which is why the goal is to fade them rather than rely on them. Fading means reducing one element at a time.
+Choose the smallest signal you rely on and remove it once, in a low-stakes setting.
+## behavioral-experiment | Behavioral Experiment | Therapy
+Testing a belief with a planned action rather than arguing with it.
+The belief that people will stare if I eat alone survives because it has never been tested. An experiment produces data, and data changes belief in a way that reasoning does not.
+Write the prediction, the test, and the result. Compare the prediction to the result in numbers.
+## prediction-error | Prediction Error | Theory
+Learning happens when reality differs from what you expected.
+This is the mechanism of exposure: the fear prediction is made, the outcome differs, and the brain updates. If nothing unexpected happens, nothing is learned, which is why avoidance produces no change.
+Make the prediction explicit before the test, so the mismatch is visible.
+## core-belief | Core Belief | Therapy
+A deep, global statement about yourself, others, or the world, usually formed early.
+Examples: I am unlovable, people leave, the world is unsafe. Core beliefs generate the automatic thoughts that appear in specific situations, which is why the same theme repeats across contexts.
+Work from the specific thought up to the belief, and test the belief with small, real evidence rather than debate.
+## intermediate-belief | Intermediate Belief | Therapy
+Rules and assumptions that sit between core beliefs and daily thoughts.
+If I make a mistake, people will see I am incompetent. The rule is conditional, it produces constant vigilance, and it can be revised without touching the core belief.
+Write the rule as an if-then sentence, then ask what the exception is.
+## automatic-thought | Automatic Thought | Therapy
+The fast evaluative thought that appears before you have decided to think.
+It arrives in shorthand and feels like perception rather than interpretation. Catching it requires noticing the shift in feeling first, then asking what just went through your mind.
+When the mood drops, write the last sentence your mind said.
+## cognitive-triad | Cognitive Triad | Depression
+The pattern of negative views about the self, the world, and the future.
+It is common in depression and often mistaken for realism, because each part feels like a conclusion drawn from evidence. The three reinforce each other: a bad self implies a bad world implies a hopeless future.
+Check each leg separately with evidence; they rarely fail together when examined one at a time.
+## anhedonia | Anhedonia | Depression
+The loss of pleasure or interest in things that used to matter.
+It is different from sadness and often more disabling, because there is no motivation to do anything. Waiting for interest to return keeps the withdrawal going.
+Use behavioural activation: schedule the activity and let the pleasure be absent for now.
+## behavioral-inhibition | Behavioral Inhibition | Anxiety
+A temperament trait of caution and withdrawal in unfamiliar situations, visible early in life.
+It raises the risk of anxiety later and does not determine it. The child who hides behind a parent can become an adult who prepares carefully, depending on what happens next.
+Treat it as a starting volume, not a destiny; the skills are the same, they are just practised earlier.
+## emotional-contagion | Emotional Contagion | Social
+Catching the emotional state of people around you.
+Tone, posture and breathing are transmitted without words, which is why a calm person in a room changes it and an agitated one does too. It works in both directions.
+Choose one calm person to stand near before a stressful event, and notice your breathing match theirs.
+## mirroring | Mirroring | Social
+Unconsciously matching the posture, pace and gestures of someone you are talking to.
+It builds rapport automatically when it is genuine, and it is exhausting when you are monitoring yourself instead. Self-monitoring breaks the natural version and makes the interaction feel mechanical.
+Put attention on what they are saying rather than on your own body, and the mirroring takes care of itself.
+## social-proof | Social Proof | Social
+Using other people's behaviour as evidence about what is correct.
+It is efficient in ambiguous situations and dangerous when the group is wrong or when the sample is selected by an algorithm.
+Before you follow the crowd, ask who exactly the crowd is and whether they have better information than you.
+## authority-bias | Authority Bias | Social
+Giving extra weight to a claim because of who said it.
+Credentials are useful evidence and not proof, and they transfer poorly across domains. A confident expert in one field is a layperson in the next, often without adjusting their tone.
+Separate the claim from the person, and ask what evidence would exist if the claim were false.
+## liking-bias | Liking Bias | Social
+Agreeing more with people you like.
+Warmth is not accuracy, and the two get confused constantly in hiring, in advice and in negotiation. The pleasant person gets the benefit of the doubt on substance.
+Ask yourself whether you would accept the same argument from someone you disliked.
+## scarcity-heuristic | Scarcity Heuristic | Decision
+Valuing something more because it is limited.
+Deadlines and limited editions work because loss aversion is attached to the possibility of missing out, which makes the object feel more desirable than it was a minute ago.
+Wait one day before any purchase made under time pressure. Real scarcity survives the delay.
+## paradox-of-choice | Paradox of Choice | Decision
+More options produce less satisfaction, not more.
+Beyond a small number, additional choices increase comparison, raise the chance of regret, and delay the decision. The chosen option is then rated lower because the unchosen ones stay in view.
+Limit the set before you choose, then commit and stop looking at the rest.
+## ego-depletion | Ego Depletion | Behavior
+The idea that self-control is a limited resource that runs down over the day.
+The strong version of this theory has not replicated well, but the practical pattern holds: decisions late in the day are worse, and structure beats willpower. Do not rely on discipline at 9 p.m.
+Put the important decisions early and remove the need for willpower later.
+## habit-loop | Habit Loop | Behavior
+Cue, routine, reward: the structure that keeps a behaviour repeating.
+Anxiety habits follow the same shape. The cue might be a physical sensation, the routine is checking or avoiding, the reward is brief relief. Changing the loop means changing the cue or the reward, not lecturing yourself.
+Write one loop you want to break in the three-part format, then substitute the routine.
+## implementation-intention | Implementation Intention | Behavior
+A plan in the form: when X happens, I will do Y.
+It works because it pre-decides the response and removes the in-the-moment negotiation. The effect is large for small behaviours and does not require motivation.
+Write one if-then plan for the situation you keep failing in.
+## stress-vulnerability-model | Stress-Vulnerability Model | Theory
+Disorder appears when stress exceeds a person's threshold, and the threshold varies.
+This explains why the same event breaks one person and not another, and why a small event can tip someone who is already loaded. It also explains relapse without blaming character.
+Track the load, not just the trigger; the trigger is often the last straw rather than the cause.
+## allostatic-load | Allostatic Load | Body
+The cumulative wear from repeated activation of the stress response.
+It shows up as sleep problems, blood pressure, digestion, immunity and mood, long before anything diagnosable. The body keeps a running total whether or not you are paying attention.
+Recovery is not optional maintenance; it is what pays down the load.
+## cortisol-awakening | Cortisol Awakening Response | Body
+The natural spike of cortisol in the first hour after waking.
+It is normal and adaptive, and it is also why morning anxiety is often the worst of the day. The spike fades; the interpretation of it does not, unless you change it.
+Expect the morning peak and give it forty minutes before you judge the day.
+## sleep-pressure | Sleep Pressure | Sleep
+The build-up of adenosine that makes you sleepy the longer you are awake.
+It is why a fixed wake time works even after a bad night, and why long naps reduce the pressure needed at night. Light, caffeine and naps all interact with it.
+Treat the wake time as fixed and the sleep will follow within a week or two.
+## circadian-misalignment | Circadian Misalignment | Sleep
+The body clock running out of step with your schedule.
+It produces insomnia at night, fatigue in the day, and a mood that feels like anxiety without a cause. Shift work, late screens and irregular weekends all push it.
+Anchor the wake time and get light early for two weeks before trying anything else.
+## sleep-reactivity | Sleep Reactivity | Sleep
+How strongly your sleep responds to stress and to your own worry about sleep.
+High reactivity means one bad night produces a run of bad nights, because the worry about sleep becomes the cause of the next one. This is the mechanism behind conditioned insomnia.
+Take the pressure off: fixed wake time, out of bed after twenty minutes, no clock-watching.
+## panic-sensitivity | Anxiety Sensitivity | Anxiety
+The fear of anxiety-related sensations themselves.
+It is the belief that a racing heart means a heart attack, or that dizziness means losing control. This belief is what turns a normal arousal spike into a panic attack.
+Test the belief with a mild, voluntary version of the sensation, and let the outcome do the arguing.
+## interoceptive-exposure | Interoceptive Exposure | Therapy
+Deliberately producing the feared body sensations to learn they are not dangerous.
+Climbing stairs to raise the heart rate, spinning to produce dizziness, breathing through a straw. The point is to break the association between sensation and catastrophe.
+Build a small ladder of sensations and practise one a day, without safety behaviours.
+## cognitive-flexibility | Cognitive Flexibility | Theory
+The ability to shift approaches when the current one stops working.
+Low flexibility looks like persistence: the same solution applied harder to a problem that changed shape. Anxiety narrows the range of options, which is why the same advice stops working.
+List three approaches you have not tried, even bad ones, before you try harder with the current one.
+## psychological-flexibility | Psychological Flexibility | Therapy
+The capacity to stay in contact with the present and act on values, even with difficult thoughts present.
+It is the central target of acceptance and commitment therapy, and it is what predicts who functions well with chronic difficulty. It is not the absence of symptoms.
+Choose one valued action and do it with the difficult thought fully present.
+## unhelpful-rule | Unhelpful Rules | Therapy
+A conditional rule that was protective once and is expensive now.
+I must be available to everyone, or I must never need help. The rule produces reliable behaviour and reliable resentment.
+Write the rule, date it to when it started making sense, and price what it costs now.
+## self-verification | Self-Verification | Social
+Seeking confirmation of the view you already hold about yourself.
+People with a negative self-view often prefer feedback that matches it, because it feels accurate and safe. Praise is discounted and criticism is kept.
+Notice which feedback you remember. The pattern of what sticks is the belief you are maintaining.
+## comparison-schema | Comparison Schema | Social
+The mental habit of measuring yourself against others as a default operation.
+It runs automatically in the presence of information about other people, which is why feeds make it worse. The comparison is usually on dimensions you did not choose.
+Decide which dimensions actually matter to you before you open anything that shows other people.
+## hedonic-treadmill | Hedonic Treadmill | Theory
+The tendency to return to a stable level of satisfaction after changes in circumstance.
+It is why upgrades do not improve mood for long, and why the goal keeps moving. Experiences, relationships and meaning resist it better than objects.
+Invest in what changes daily life rather than what changes week one.
+## effort-justification | Effort Justification | Judgment
+Valuing an outcome more because it was hard to obtain.
+It protects you from the discomfort of wasted effort and it distorts decisions: the painful path gets rated as better, independent of results.
+Ask whether you would choose it again from scratch, knowing the effort required.
+## moral-licensing | Moral Licensing | Behavior
+Doing something good makes you feel entitled to something less good.
+It works in both directions and it is unconscious. The good deed is used as credit and the ledger is not shown to you.
+Notice the sequence: after a virtuous act, what do you allow yourself.
+## ostracism-effect | Ostracism Effect | Social
+The sharp pain of being excluded, even by strangers in a trivial game.
+Social exclusion activates pain-related regions and reduces reasoning capacity, which is why rejection makes people impulsive and compliant. The reaction is disproportionate to the stakes.
+Name it as a body reaction and delay decisions until the reaction passes.
+## rejection-sensitivity-loop | Rejection Sensitivity Loop | Relationships
+Anticipating rejection, acting defensively, and producing the rejection you feared.
+The vigilance is read by others as coldness or hostility, which invites the withdrawal that then confirms the belief. The loop runs without anyone intending it.
+Say the fear out loud once, in plain language, before you act on it.
