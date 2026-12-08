@@ -1,0 +1,452 @@
+## sleep-onset-latency | Sleep Onset Latency | Sleep
+The minutes between lights out and sleep.
+Normal is roughly ten to twenty minutes. Much longer suggests arousal that has not come down, much shorter can suggest accumulated sleep debt.
+Track it for a week before concluding anything; a single bad night is not a pattern.
+## sleep-architecture | Sleep Architecture | Sleep
+The cycle structure of light, deep and REM sleep across the night.
+Deep sleep dominates the early night and REM the later part, which is why cutting sleep short removes REM disproportionately.
+Protecting the last two hours of sleep protects mood regulation more than the same time added at the start.
+## slow-wave-sleep | Slow-Wave Sleep | Sleep
+The deepest stage, where physical restoration and memory consolidation concentrate.
+It is concentrated in the first half of the night, so late bedtimes cost less deep sleep than early wake times.
+If you must shorten sleep, shorten the end rather than the beginning.
+## rem-sleep | REM Sleep | Sleep
+The stage with rapid eye movement, vivid dreams and high emotional processing.
+REM is when emotional memories are reprocessed, and its loss is associated with irritability and flat mood.
+Regular sleep timing protects REM more than total hours do.
+## sleep-debt | Sleep Debt | Sleep
+The accumulated shortfall between sleep needed and sleep obtained.
+It does not resolve in one long lie-in, and it degrades mood and attention before it produces obvious sleepiness.
+Repay it with earlier nights rather than later mornings.
+## sleep-inertia | Sleep Inertia | Sleep
+The grogginess in the first minutes to hour after waking.
+It is worse when waking from deep sleep or after short sleep, and it is not a sign of illness.
+Light, movement and water shorten it more reliably than caffeine.
+## nocturnal-awakening | Nocturnal Awakening | Sleep
+Waking during the night, which is normal in itself.
+The problem is usually the response to the waking, not the waking. Brief wakings are common and unnoticed when they are not interpreted as failure.
+Do not check the time; let the waking pass without commentary.
+## early-morning-waking | Early Morning Waking | Sleep
+Waking well before the alarm and being unable to return to sleep.
+Common in depression and in high-stress periods, and it often signals that the arousal system is already active at four in the morning.
+Keep the wake time fixed and get light early; discuss persistent patterns with a doctor.
+## hypersomnia | Hypersomnia | Sleep
+Excessive sleepiness despite adequate time in bed.
+It differs from fatigue: the person can fall asleep anywhere and still feels unrefreshed. It warrants a medical assessment.
+Do not treat it with more caffeine before ruling out sleep disorders.
+## restless-legs | Restless Legs | Sleep
+An urge to move the legs that worsens at rest and in the evening.
+It is a neurological pattern, often linked to iron status, and it is frequently misread as anxiety.
+Ask for ferritin testing and avoid late caffeine and alcohol.
+## bruxism | Bruxism | Sleep
+Clenching or grinding the teeth during sleep.
+It increases during stressful periods and produces morning jaw pain and headaches that get attributed to other causes.
+A dental guard protects the teeth; jaw release before bed reduces the pattern.
+## somatic-tension | Somatic Tension | Body
+Muscular holding that persists without conscious intention.
+It is the body's half-finished defensive posture, and it produces neck pain, headaches and a sense of being unable to relax.
+Contrast tightening and releasing the same muscle to make the holding perceptible.
+## muscle-guarding | Muscle Guarding | Body
+Guarding an area of the body against expected pain or movement.
+The guarding itself becomes the source of pain, which then justifies more guarding.
+Gentle movement within a comfortable range interrupts the loop better than rest.
+## breath-holding | Breath Holding | Body
+Brief pauses in breathing, often during concentration or stress.
+They raise carbon dioxide and produce a sudden urge to breathe hard, which is then read as a sign of a problem.
+Notice the pause, then exhale fully and let the next breath come in on its own.
+## shallow-breathing | Shallow Breathing | Body
+Breathing mostly in the upper chest with little diaphragm movement.
+It maintains a low level of arousal and a feeling of not getting enough air, without any actual oxygen problem.
+Lie down with a hand on the belly and let the lower hand move first.
+## sighing | Sighing | Body
+Involuntary deep breaths that reset the lungs.
+They are a normal regulatory mechanism and increase in frequency under stress. Frequent sighing is not a sign of lung disease.
+Let the sigh happen; suppressing it increases the urge.
+## yawning | Yawning | Body
+A stretch-and-inhale reflex linked to arousal and temperature regulation.
+It increases with fatigue and stress and is contagious, which is social, not pathological.
+Yawn freely; the suppression is more effortful than the yawn.
+## hyperventilation | Hyperventilation | Body
+Breathing faster or deeper than metabolic needs require.
+It lowers carbon dioxide, which produces dizziness, tingling and chest tightness that then feel like a serious problem.
+Slow the exhale rather than trying to take a deep breath, which usually makes it worse.
+## respiratory-alkalosis | Respiratory Alkalosis | Body
+The blood chemistry change produced by overbreathing.
+It causes tingling in the hands and face, lightheadedness and muscle twitching. It is uncomfortable and it is not dangerous in this context.
+Slower breathing reverses it within a few minutes.
+## paresthesia | Paresthesia | Body
+Tingling or numbness in the hands, feet or face.
+In anxiety it usually comes from overbreathing or from tension, not from nerve damage. It resolves when breathing normalises.
+Check whether it appears with fast breathing; if it does, slow the exhale.
+## dizziness-lightheadedness | Lightheadedness | Body
+A sense of faintness or spinning without actually fainting.
+Usually from blood pressure changes, overbreathing or dehydration, and rarely from anything serious in a young healthy person.
+Sit down, breathe slower, drink water, and stand up gradually.
+## orthostatic-hypotension | Orthostatic Hypotension | Body
+A drop in blood pressure on standing, producing brief dizziness.
+Common with dehydration, heat, some medications and low fitness, and often misread as an anxiety symptom.
+Stand slowly, clench the legs before rising, and stay hydrated.
+## heart-rate-variability | Heart Rate Variability | Body
+The variation between heartbeats, used as a rough index of flexibility.
+Higher variability generally indicates a system that can shift states easily; low variability indicates sustained load.
+Slow breathing at about six breaths a minute raises it within minutes.
+## vagal-brake | Vagal Brake | Body
+The fast parasympathetic influence that slows the heart.
+It is why a long exhale calms you within seconds rather than minutes.
+Extend the exhale and keep it comfortable; forcing it too long backfires.
+## baroreflex | Baroreflex | Body
+The blood pressure reflex that adjusts heart rate with posture and effort.
+It explains why standing up quickly or straining can make you briefly lightheaded.
+Move gradually after lying down and avoid breath-holding during effort.
+## cortisol-reactivity | Cortisol Reactivity | Body
+How sharply your cortisol responds to challenge.
+The pattern matters more than a single measurement, and a single blood test at an arbitrary time tells you very little.
+Interpret results with the sampling time in mind.
+## hpa-axis | HPA Axis | Body
+The hormonal loop connecting the brain to the adrenal stress response.
+It is the slow arm of the stress system, taking minutes to hours, which is why stress effects outlast the event.
+Regular sleep, light and meals are the most reliable inputs it has.
+## sympathetic-activation | Sympathetic Activation | Body
+The fight-or-flight branch that raises heart rate, blood pressure and alertness.
+It is fast and involuntary, so it cannot be switched off by decision, only downregulated by slower inputs.
+Use the exhale, cool air and movement rather than trying to talk it down.
+## parasympathetic-withdrawal | Parasympathetic Withdrawal | Body
+The reduction of the rest-and-digest branch during stress.
+It is the other half of the same response, and it explains why digestion and sleep suffer first.
+Eating and sleeping on schedule gives that branch a reason to re-engage.
+## autonomic-arousal | Autonomic Arousal | Body
+The overall level of activation in the body's automatic systems.
+It rises with stress, caffeine, poor sleep and illness, and it lowers the threshold for every anxiety symptom.
+Track the inputs before assuming the arousal is unexplained.
+## interoception | Interoception | Body
+The sense of the body's internal state: heartbeat, breath, gut, temperature.
+Anxiety amplifies it and distorts it, so the signal becomes loud and unreliable at the same time.
+Practise noticing neutral sensations, like temperature in the hands, to recalibrate.
+## central-sensitisation | Central Sensitisation | Body
+Amplification of pain signals in the nervous system after prolonged input.
+The pain is real and the volume is turned up, which is why it does not match tissue damage.
+Graded movement, sleep and stress reduction reduce the amplification; rest alone tends to worsen it.
+## nociception | Nociception | Body
+The nervous system's detection of potentially damaging stimuli.
+It is not the same as pain, which is produced in the brain and includes attention, expectation and mood.
+Treating the context treats the pain.
+## fatigue-vs-sleepiness | Fatigue vs Sleepiness | Body
+Fatigue is low energy; sleepiness is the urge to sleep.
+They feel different and point in different directions: sleepiness responds to sleep, fatigue often responds to activity and load reduction.
+Check which one you have before deciding what to do.
+## burnout | Burnout | Body
+Exhaustion, cynicism and reduced efficacy from prolonged unmanageable demand.
+It is a load problem before it is a personal one, and it rarely resolves with a holiday.
+Change the demand or the control over it; rest without that change only postpones it.
+## compassion-fatigue | Compassion Fatigue | Body
+Depletion from sustained care for others' distress.
+It shows up as numbness and irritability in people who are usually warm, which then produces shame.
+Reduce exposure deliberately and re-establish the boundaries that eroded.
+## emotional-suppression | Emotional Suppression | Emotion
+Inhibiting the outward expression of an emotion.
+It reduces visible signs and leaves the internal arousal intact or higher, which is why it is tiring.
+Express one small part of what you feel to one person and note the effect.
+## expressive-suppression | Expressive Suppression | Emotion
+Managing the face and voice rather than the feeling.
+It is the strategy most associated with cost: less connection, more physiological load, worse memory for the conversation.
+Swap one instance for a simpler honest statement.
+## reappraisal | Reappraisal | Emotion
+Changing the meaning of a situation to change its emotional impact.
+It is the strategy with the best long-term record, because it works before the emotion is fully running.
+Ask what else this could mean before deciding how to feel about it.
+## acceptance | Acceptance | Emotion
+Allowing an experience to be present without fighting it.
+It is not resignation: it is dropping the second struggle, the one about having the feeling at all.
+Name the feeling and stop arguing with it for sixty seconds.
+## decentering | Decentering | Emotion
+Seeing a thought as a thought rather than as the world.
+It creates the gap where choice becomes possible, and it is the core mechanism in most modern talk therapies.
+Say: I am having the thought that... and notice the small distance.
+## distress-tolerance-skill | Distress Tolerance | Emotion
+The capacity to stay in a difficult moment without acting to end it.
+It is a skill, not a trait, and it is built by short deliberate practice rather than by insight.
+Pick one discomfort and stay with it for two minutes past the point you usually move.
+## window-of-tolerance | Window of Tolerance | Emotion
+The range of arousal in which you can think and feel at the same time.
+Above it you are activated, below it you are shut down, and the same techniques do not work in both states.
+Check which side you are on before choosing a tool.
+## co-regulation | Co-regulation | Emotion
+Using another person's calm state to settle your own.
+It is a biological capacity, not a weakness, and it works through voice, pace and presence.
+Choose someone steady rather than someone who escalates with you.
+## self-soothing | Self-Soothing | Emotion
+Using the senses to reduce arousal directly.
+It works because it bypasses reasoning and speaks to the body's regulatory systems.
+Choose one sense and use it deliberately, rather than scrolling.
+## meta-emotion | Meta-Emotion | Emotion
+How you feel about having a feeling.
+Shame about anxiety is often more disabling than the anxiety, because it adds a second layer of threat.
+Address the judgement first; the original feeling usually shrinks with it.
+## emotion-schema | Emotion Schema | Emotion
+The beliefs you hold about emotions in general.
+Beliefs such as emotions are weakness or must be controlled determine how much you suppress.
+Write your three beliefs about emotions and check where they came from.
+## rumination-brooding | Brooding | Emotion
+Repetitive, passive comparison of your situation with unachieved standards.
+It feels like problem solving and produces no solutions, which is the defining difference.
+Convert one loop into a single written question with a next action.
+## reflective-pondering | Reflective Pondering | Emotion
+Repetitive thinking aimed at understanding rather than lamenting.
+It is the useful cousin of brooding, and the distinction is whether the loop produces a next step.
+Ask what you learned, then stop.
+## co-rumination | Co-rumination | Emotion
+Extended mutual rehearsal of problems with another person.
+It feels supportive and increases both closeness and distress, which is why it is hard to notice.
+Set a limit at the start: ten minutes on the problem, then something else.
+## meta-worry | Meta-Worry | Emotion
+Worry about worrying.
+It adds a second fear, that the worry itself will cause harm, and it makes the first one harder to leave.
+Treat the worry as uncomfortable rather than dangerous and the second layer loses its fuel.
+## worry-spiral | Worry Spiral | Emotion
+One concern generating the next until the original is unrecognisable.
+The chain is maintained by questions that cannot be answered, each one opening another.
+Write the chain down; the page shows the escalation and stops it.
+## thought-suppression | Thought Suppression | Emotion
+Trying to not think a thought.
+It reliably increases the frequency of the thought, because monitoring for it requires holding it in mind.
+Replace suppression with a scheduled time to think about it.
+## ironic-process | Ironic Process | Emotion
+The mental monitoring that makes forbidden thoughts return.
+It explains why telling yourself to stay calm produces the opposite, and why distraction sometimes fails.
+Give the mind a specific task instead of a prohibition.
+## intrusive-thought | Intrusive Thought | Emotion
+An unwanted thought that arrives without invitation.
+Intrusive thoughts are near-universal; the problem is the meaning assigned to them, not their presence.
+Let it pass without analysis; analysis is what converts it into an obsession.
+## mental-compulsion | Mental Compulsion | Emotion
+Internal rituals such as reviewing, counting or neutralising a thought.
+They are invisible to others and function exactly like physical checking, which is why the cycle persists.
+Notice the ritual, delay it, and let the discomfort sit.
+## reassurance-cycle | Reassurance Cycle | Emotion
+Asking for certainty, receiving it, and needing it again.
+Relief shortens with each round, which is the signature that the reassurance is feeding the problem.
+Reduce frequency rather than stopping abruptly, and tolerate the gap.
+## somatic-checking | Somatic Checking | Emotion
+Repeatedly scanning the body for signs of illness.
+Attention finds normal variation and labels it as evidence, which then justifies more scanning.
+Limit checking to a fixed daily window.
+## health-anxiety-cycle | Health Anxiety Cycle | Body
+Sensation, interpretation, checking, temporary relief, heightened attention.
+Each round lowers the threshold, so the same sensation produces more fear next time.
+The exit is through the interpretation and the checking, not through more tests.
+## depersonalisation | Depersonalisation | Mind
+A sense of being detached from yourself, as if watching from outside.
+It is a stress response that protects against overwhelm and it is common in panic, fatigue and trauma.
+Ground through the senses and let it lift; fighting it prolongs it.
+## derealisation | Derealisation | Mind
+The sense that the world is unreal, flat or distant.
+It is the same protective mechanism turned outward, and it is not psychosis.
+Describe the physical properties of one object in detail to come back.
+## dissociation-continuum | Dissociation Continuum | Mind
+A range from mild daydreaming to gaps in memory and identity.
+Most experiences sit at the mild end and are not a disorder, and knowing the range reduces fear about the mild end.
+Track when it happens; fatigue and conflict are the usual triggers.
+## freeze-response | Freeze Response | Mind
+Immobility when fight and flight are both unavailable.
+It is involuntary and it is why people cannot move or speak in some situations. It is not cowardice.
+Movement, even small, is the way out; start with the hands or feet.
+## fawn-response | Fawn Response | Mind
+Appeasing and complying to end a threat.
+It works in the moment and leaves anger and self-erasure afterwards, which is often mistaken for a personality flaw.
+Notice the appeasement after the fact and practise one small refusal.
+## tonic-immobility | Tonic Immobility | Mind
+A sustained freeze state with muscle rigidity and reduced responsiveness.
+It occurs in situations of inescapable threat and is a documented survival response.
+Warmth, movement and time reverse it; self-blame keeps it going.
+## hypervigilance | Hypervigilance | Mind
+Continuous scanning for threat, even in safe settings.
+It consumes attention and produces the fatigue that looks like depression.
+Reduce it by deliberately orienting to safety cues, repeatedly, in safe places.
+## startle-reflex | Startle Reflex | Body
+An involuntary whole-body response to sudden stimulus.
+It is amplified by a raised baseline, which is why it is worse during stress and after trauma.
+Tell people you startle easily and give yourself a moment before responding.
+## trauma-trigger | Trauma Trigger | Mind
+A cue that reactivates a past threat response in the present.
+Triggers are learned associations, not weaknesses, and they can be weakened by controlled exposure.
+Name the cue and the memory it connects to; naming reduces the automatic quality.
+## emotional-flashback | Emotional Flashback | Mind
+A sudden return of the feelings of a past event without the memory.
+It is often mistaken for a random mood collapse, which makes it more confusing.
+Ask how old the feeling is; that question frequently reveals the source.
+## body-memory | Body Memory | Mind
+Physical reactions stored from past events and reactivated by resemblance.
+The body responds to similarity before the mind identifies it, which is why the reaction feels out of proportion.
+Look for what today resembles, rather than arguing with the reaction.
+## attachment-anxiety | Attachment Anxiety | Relation
+A pattern of fearing abandonment and seeking constant closeness.
+It produces protest behaviour when connection is uncertain, which then pushes the other person away.
+Name the fear to the person directly instead of testing them.
+## attachment-avoidance | Attachment Avoidance | Relation
+Discomfort with closeness and reliance on self-sufficiency.
+It reduces immediate vulnerability and increases long-term isolation, which is then rationalised as independence.
+Ask for one small thing and notice that the relationship survives it.
+## internal-working-model | Internal Working Model | Relation
+The template for what to expect from relationships.
+It was formed early and operates automatically, which is why the same pattern appears with different people.
+Write the template down and check it against current evidence.
+## reflective-function | Reflective Function | Relation
+The capacity to understand behaviour in terms of mental states.
+It is what allows you to consider that someone's sharpness was about their day, not about you.
+Practise generating two explanations before reacting.
+## mentalisation | Mentalisation | Relation
+Imagining what is going on in someone's mind, and in your own.
+It fails under stress, exactly when it is most needed, which is when misunderstandings escalate.
+Slow down and ask a question rather than concluding.
+## epistemic-trust | Epistemic Trust | Relation
+The willingness to take in new information from another person.
+It is reduced after betrayal and abuse, which makes therapy and advice hard to absorb.
+Build it with small consistent interactions rather than with intensity.
+## protest-behaviour | Protest Behaviour | Relation
+Actions designed to provoke a response and confirm the relationship.
+They are bids for connection expressed as conflict, and they usually produce the opposite of the reassurance sought.
+Recognise the bid and state it in words instead.
+## deactivation-strategy | Deactivation | Relation
+Suppressing attachment needs and turning attention away from closeness.
+It looks like calm and costs a great deal of effort, which is why it collapses under prolonged stress.
+Let one need be visible to one person.
+## hyperactivating-strategy | Hyperactivation | Relation
+Amplifying attachment signals to keep the other person close.
+It works briefly and confirms the fear of abandonment over time.
+Reduce the volume and increase the clarity: one direct sentence beats ten signals.
+## boundary-setting | Boundary Setting | Relation
+Stating what you will and will not do, without controlling others.
+Boundaries are about your behaviour, not their compliance, which is why they are easier to hold.
+Write the boundary as a statement about your action, not their change.
+## assertiveness | Assertiveness | Relation
+Expressing needs and limits without aggression or collapse.
+It sits between the two failure modes and has to be practised because it is rarely modelled.
+Use one script: when you do X, I feel Y, I need Z.
+## codependency | Codependency | Relation
+Organising your wellbeing around another person's needs and moods.
+It feels like care and functions as control, and it produces resentment that is then suppressed.
+Practise one act of care that is not about their approval.
+## people-pleasing | People-Pleasing | Relation
+Agreeing to reduce the risk of disapproval.
+The relief is immediate and the cost accumulates as resentment, exhaustion and lost self-knowledge.
+Delay one yes by an hour and decide again.
+## conflict-avoidance | Conflict Avoidance | Relation
+Preventing disagreement at the cost of the issue.
+The issue does not disappear; it accumulates until it discharges at a disproportionate trigger.
+Raise the small thing early, while it is still small.
+## repair-attempt | Repair Attempt | Relation
+A gesture that de-escalates a conflict and reconnects.
+Repair is more predictive of relationship quality than the frequency of conflict.
+Make the attempt early, before positions harden.
+## habituation | Habituation | Behaviour
+The reduction of a response after repeated exposure.
+It is the engine of exposure therapy: fear falls with repetition, not with reassurance.
+Repeat the same situation often enough for the drop to appear.
+## fear-extinction | Fear Extinction | Behaviour
+The weakening of a learned fear when the cue is repeatedly safe.
+It does not erase the original learning; it builds a competing one that has to be retrieved in context.
+Practise in the place where the fear occurs, not only in imagination.
+## inhibitory-learning | Inhibitory Learning | Behaviour
+The new safety learning that competes with the old fear.
+It is strengthened by surprise: the outcome must violate the expectation, not merely repeat safety.
+Design exposures where what you fear clearly does not happen.
+## safety-learning | Safety Learning | Behaviour
+Learning that a situation is safe through direct experience.
+It cannot be installed by argument, which is why explaining to yourself does not work.
+One real experience outweighs ten explanations.
+## reinstatement | Reinstatement | Behaviour
+The return of a fear after a stressful event.
+It is normal and does not mean the work was wasted; it means the newer learning needs refreshing.
+Return to the exposure briefly rather than restarting from the beginning.
+## spontaneous-recovery | Spontaneous Recovery | Behaviour
+The reappearance of a conditioned fear after a gap.
+It fades faster than the original, which is worth knowing when it happens.
+Repeat one exposure and note how quickly it falls.
+## generalisation | Generalisation | Behaviour
+The spreading of a learned response to similar situations.
+It works for safety learning too, which is why one success often loosens several related fears.
+Do the exposure in two different places to speed the spread.
+## behavioural-activation | Behavioural Activation | Behaviour
+Scheduling activity to lift mood, rather than waiting for motivation.
+Mood follows action in this model, which is the inverse of how it feels.
+Choose one small activity and do it at a fixed time regardless of mood.
+## activity-scheduling | Activity Scheduling | Behaviour
+Planning the week in blocks of activity and rest.
+It converts vague intention into something that happens, and it makes the actual week visible.
+Block the rest first; it is the item most often deleted.
+## mastery-experience | Mastery Experience | Behaviour
+Doing something difficult and succeeding, which builds self-efficacy.
+It is the strongest source of confidence, ahead of encouragement or observation.
+Choose tasks slightly beyond current comfort and finish them.
+## values-clarification | Values Clarification | Values
+Identifying what matters to you independent of outcome.
+Values give direction when mood is unreliable, and they are chosen rather than felt.
+Write three values and one action for each this week.
+## committed-action | Committed Action | Values
+Acting on a value even when the feeling is unfavourable.
+It is the difference between values as words and values as behaviour.
+Choose the smallest possible action and do it while anxious.
+## willingness | Willingness | Values
+The readiness to have uncomfortable experience in service of something you care about.
+It is not wanting the discomfort; it is accepting it as the price.
+Say the price out loud before starting.
+## psychological-inflexibility | Psychological Inflexibility | Values
+Rigidity in the face of experience: avoidance, fusion, rule-following.
+It is the common pathway across most anxiety presentations and the target of acceptance-based work.
+Look for the rule you are following and ask who wrote it.
+## stimulus-control | Stimulus Control | Sleep
+Changing the cues associated with a behaviour.
+Cues drive behaviour more than intention, which is why environment changes outperform willpower.
+Change one cue in the environment and hold it for two weeks.
+## sleep-restriction | Sleep Restriction | Sleep
+Compressing time in bed to match actual sleep, then expanding.
+It raises sleep pressure and rebuilds the bed-sleep association, and it is the core of insomnia treatment.
+Do it with guidance if sleep is severely disrupted.
+## motivational-interviewing | Motivational Interviewing | Therapy
+A conversational style that strengthens the person's own reasons for change.
+Advice creates resistance; eliciting the person's reasons creates movement.
+Ask what they want and why, then reflect it back.
+## therapeutic-alliance | Therapeutic Alliance | Therapy
+The working relationship between client and therapist.
+It predicts outcome better than the specific technique in many studies.
+If it does not feel workable after a few sessions, say so rather than quitting silently.
+## homework-adherence | Homework Adherence | Therapy
+Whether the between-session work actually happens.
+Therapy without practice is education without change, and adherence is the best predictor of results.
+Choose one task per week that you will genuinely do.
+## relapse-prevention | Relapse Prevention | Therapy
+Planning for the return of symptoms before it happens.
+Setbacks are expected in any learning curve, and having a plan prevents the setback from becoming a collapse.
+Write your early warning signs and your first three steps.
+## self-monitoring | Self-Monitoring | Assessment
+Recording the behaviour you want to change.
+Measurement changes behaviour before any intervention, which is why logs work even when nothing else does.
+Record for three days without trying to improve anything.
+## chain-analysis | Chain Analysis | Therapy
+Mapping the sequence that led to a behaviour.
+It identifies the earliest point of intervention, which is usually much earlier than the moment of action.
+Write the chain backwards from the behaviour to the trigger.
+## functional-analysis | Functional Analysis | Assessment
+Identifying what a behaviour does for you.
+Behaviours persist because they work in some way, even when the cost is high.
+Name the function before trying to remove the behaviour.
+## exposure-hierarchy | Exposure Hierarchy | Therapy
+A ranked list of feared situations from easiest to hardest.
+It turns an overwhelming fear into a sequence with a next step.
+Write ten items and rate each out of ten, then start at the one rated three.
+## cognitive-restructuring | Cognitive Restructuring | Therapy
+Testing and revising unhelpful interpretations.
+It is not positive thinking; it is accuracy, including when the accurate conclusion is bad.
+Write the evidence, not the reassurance.
+## socratic-questioning | Socratic Questioning | Therapy
+Guided questions that let the person reach the conclusion themselves.
+Conclusions reached this way are held more firmly than ones delivered as advice.
+Ask what the evidence is before offering your view.
+## psychoeducation | Psychoeducation | Therapy
+Learning how a problem works.
+Understanding the mechanism reduces fear and improves adherence, which is why it comes first in most protocols.
+Learn the cycle before trying to break it.
+## sleep-hygiene | Sleep Hygiene | Sleep
+The behavioural conditions that support sleep.
+It is necessary and not sufficient: it helps good sleepers and rarely fixes insomnia alone.
+Apply it consistently for two weeks before judging.
